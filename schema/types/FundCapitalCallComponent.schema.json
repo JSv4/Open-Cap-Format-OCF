@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundCapitalCallComponent.schema.json",
+  "title": "Type - Fund Capital Call Component",
+  "description": "Type representation of the portion of a capital call (or contribution) made for a single purpose",
+  "type": "object",
+  "properties": {
+    "purpose": {
+      "description": "Purpose of this portion of the call",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundCapitalCallPurposeType.schema.json"
+    },
+    "amount": {
+      "description": "Amount called for this purpose",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Monetary.schema.json"
+    },
+    "portfolio_investment_id": {
+      "description": "Identifier of the FundPortfolioInvestment funded by this portion, if any",
+      "type": "string"
+    },
+    "outside_commitment": {
+      "description": "True if this portion is payable in addition to, and does not reduce, the unfunded commitment (e.g. late-closing interest). Defaults to false",
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false,
+  "required": ["purpose", "amount"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/types/FundCapitalCallComponent.schema.json"
+}

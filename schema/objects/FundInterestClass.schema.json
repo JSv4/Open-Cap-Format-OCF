@@ -1,0 +1,58 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/objects/FundInterestClass.schema.json",
+  "title": "Object - Fund Interest Class",
+  "description": "Object describing a class of interests issued by a fund vehicle (e.g. Class A limited partner interests, the general partner interest, or carried interest points) and the economic terms common to that class",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/Object.schema.json"
+    }
+  ],
+  "properties": {
+    "object_type": {
+      "const": "FUND_INTEREST_CLASS"
+    },
+    "fund_entity_id": {
+      "description": "Identifier of the FundEntity that issues interests of this class",
+      "type": "string"
+    },
+    "name": {
+      "description": "Name of the class (e.g. Class A Limited Partner Interests)",
+      "type": "string"
+    },
+    "class_type": {
+      "description": "Economic character of the class",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundInterestClassType.schema.json"
+    },
+    "currency": {
+      "description": "Currency in which commitments, contributions and distributions of the class are denominated",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/CurrencyCode.schema.json"
+    },
+    "quantity_unit": {
+      "description": "How the optional `quantity` of interests in this class is denominated",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundInterestQuantityUnitType.schema.json"
+    },
+    "authorized_quantity": {
+      "description": "Total units, shares or points authorized for the class (e.g. 100 carry points)",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Numeric.schema.json"
+    },
+    "minimum_commitment": {
+      "description": "Minimum commitment for an interest of this class, subject to waiver",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Monetary.schema.json"
+    },
+    "management_fee_terms": {
+      "description": "Management fee terms of the class. If absent, the class does not bear management fees",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/ManagementFeeTerms.schema.json"
+    },
+    "distribution_waterfall_id": {
+      "description": "Identifier of the FundDistributionWaterfall that governs distributions on this class. If absent, distributions are made to holders without carried interest",
+      "type": "string"
+    },
+    "id": {},
+    "comments": {}
+  },
+  "additionalProperties": false,
+  "required": ["fund_entity_id", "name", "class_type", "currency"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/objects/FundInterestClass.schema.json"
+}

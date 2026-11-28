@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundLifecycleEventType.schema.json",
+  "title": "Enum - Fund Lifecycle Event Type",
+  "description": "Enumeration of fund-level lifecycle events:\n- INVESTMENT_PERIOD_TERMINATION: the investment period ends, whether on expiry or early termination\n- INVESTMENT_PERIOD_SUSPENSION: the investment period is suspended (e.g. following a key person event)\n- INVESTMENT_PERIOD_REINSTATEMENT: a suspended investment period is reinstated\n- TERM_EXTENSION: the term of the vehicle is extended\n- KEY_PERSON_EVENT: a key person event occurs\n- GENERAL_PARTNER_REMOVAL: the general partner is removed or replaced\n- SUCCESSOR_FUND_FEE_COMMENCEMENT: management fees begin on a successor fund (often a fee step-down trigger)\n- DISSOLUTION: the vehicle is dissolved",
+  "type": "string",
+  "enum": [
+    "INVESTMENT_PERIOD_TERMINATION",
+    "INVESTMENT_PERIOD_SUSPENSION",
+    "INVESTMENT_PERIOD_REINSTATEMENT",
+    "TERM_EXTENSION",
+    "KEY_PERSON_EVENT",
+    "GENERAL_PARTNER_REMOVAL",
+    "SUCCESSOR_FUND_FEE_COMMENCEMENT",
+    "DISSOLUTION"
+  ],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/enums/FundLifecycleEventType.schema.json"
+}

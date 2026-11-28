@@ -56,6 +56,41 @@
     "security_id": "vesting-ex-1",
     "date": "2021-01-01",
     "vesting_condition_id": "vesting-start"
+  },
+  {
+    "object_type": "TX_VESTING_START",
+    "id": "vs-nw-carry-alice",
+    "date": "2023-03-15",
+    "security_id": "sec-nw-carry-alice",
+    "vesting_condition_id": "vesting-start"
+  },
+  {
+    "object_type": "TX_VESTING_START",
+    "id": "vs-nw-carry-ben",
+    "date": "2023-03-15",
+    "security_id": "sec-nw-carry-ben",
+    "vesting_condition_id": "vesting-start"
+  },
+  {
+    "object_type": "TX_VESTING_START",
+    "id": "vs-hp-carry-dana",
+    "date": "2021-02-01",
+    "security_id": "sec-hp-carry-dana",
+    "vesting_condition_id": "vesting-start"
+  },
+  {
+    "object_type": "TX_VESTING_START",
+    "id": "vs-hp-carry-eli",
+    "date": "2021-02-01",
+    "security_id": "sec-hp-carry-eli",
+    "vesting_condition_id": "vesting-start"
+  },
+  {
+    "object_type": "TX_VESTING_START",
+    "id": "vs-hp-carry-farah",
+    "date": "2021-02-01",
+    "security_id": "sec-hp-carry-farah",
+    "vesting_condition_id": "vesting-start"
   }
 ]
 ```

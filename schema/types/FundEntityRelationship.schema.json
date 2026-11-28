@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundEntityRelationship.schema.json",
+  "title": "Type - Fund Entity Relationship",
+  "description": "Type representation of a directional relationship from the entity holding this record to another entity in the same fund structure",
+  "type": "object",
+  "properties": {
+    "relationship_type": {
+      "description": "How this entity relates to the related entity",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundEntityRelationshipType.schema.json"
+    },
+    "related_fund_entity_id": {
+      "description": "Identifier of the related FundEntity",
+      "type": "string"
+    },
+    "effective_date": {
+      "description": "Date the relationship took effect",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Date.schema.json"
+    }
+  },
+  "additionalProperties": false,
+  "required": ["relationship_type", "related_fund_entity_id"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/types/FundEntityRelationship.schema.json"
+}

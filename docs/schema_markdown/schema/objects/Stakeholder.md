@@ -71,6 +71,96 @@
       ]
     },
     "comments": []
+  },
+  {
+    "object_type": "STAKEHOLDER",
+    "id": "sh-lakeshore",
+    "name": {
+      "legal_name": "Lakeshore University Endowment"
+    },
+    "stakeholder_type": "INSTITUTION",
+    "current_relationship": "INVESTOR"
+  },
+  {
+    "object_type": "STAKEHOLDER",
+    "id": "sh-bayview",
+    "name": {
+      "legal_name": "Bayview County Employees' Retirement System"
+    },
+    "stakeholder_type": "INSTITUTION",
+    "current_relationship": "INVESTOR"
+  },
+  {
+    "object_type": "STAKEHOLDER",
+    "id": "sh-meridian",
+    "name": {
+      "legal_name": "Meridian Family Office LLC"
+    },
+    "stakeholder_type": "INSTITUTION",
+    "current_relationship": "INVESTOR"
+  },
+  {
+    "object_type": "STAKEHOLDER",
+    "id": "sh-granite",
+    "name": {
+      "legal_name": "Granite Manufacturing Co. Retirement Plan"
+    },
+    "stakeholder_type": "INSTITUTION",
+    "current_relationship": "INVESTOR"
+  },
+  {
+    "object_type": "STAKEHOLDER",
+    "id": "sh-northbridge",
+    "name": {
+      "legal_name": "Northbridge Secondary Partners III, L.P."
+    },
+    "stakeholder_type": "INSTITUTION",
+    "current_relationship": "INVESTOR"
+  },
+  {
+    "object_type": "STAKEHOLDER",
+    "id": "sh-summit",
+    "name": {
+      "legal_name": "Summit State Teachers' Retirement System"
+    },
+    "stakeholder_type": "INSTITUTION",
+    "current_relationship": "INVESTOR"
+  },
+  {
+    "object_type": "STAKEHOLDER",
+    "id": "sh-ironwood",
+    "name": {
+      "legal_name": "Ironwood Industries Pension Trust"
+    },
+    "stakeholder_type": "INSTITUTION",
+    "current_relationship": "INVESTOR"
+  },
+  {
+    "object_type": "STAKEHOLDER",
+    "id": "sh-harmon",
+    "name": {
+      "legal_name": "Harmon Mutual Insurance Company"
+    },
+    "stakeholder_type": "INSTITUTION",
+    "current_relationship": "INVESTOR"
+  },
+  {
+    "object_type": "STAKEHOLDER",
+    "id": "sh-crestline",
+    "name": {
+      "legal_name": "Crestline Holdings LLC"
+    },
+    "stakeholder_type": "INSTITUTION",
+    "current_relationship": "INVESTOR"
+  },
+  {
+    "object_type": "STAKEHOLDER",
+    "id": "sh-kestrel",
+    "name": {
+      "legal_name": "Kestrel Sovereign Investment Authority"
+    },
+    "stakeholder_type": "INSTITUTION",
+    "current_relationship": "INVESTOR"
   }
 ]
 ```

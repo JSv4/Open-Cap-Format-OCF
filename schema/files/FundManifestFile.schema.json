@@ -1,0 +1,135 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/files/FundManifestFile.schema.json",
+  "title": "OCF Fund Manifest File",
+  "description": "Top-level schema describing an OCF fund package: a fund program (one or more related vehicles such as main, parallel and feeder funds, AIVs, general partners and carry vehicles) together with references to the files holding its vehicles, interest classes, waterfalls, stakeholders, side letters, portfolio investments and transactions",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/files/File.schema.json"
+    }
+  ],
+  "properties": {
+    "ocf_version": {
+      "description": "OCF Version Identifier -- the current semantic version (https://semver.org/spec/v2.0.0.html)",
+      "const": "1.1.1-alpha+main"
+    },
+    "file_type": {
+      "const": "OCF_FUND_MANIFEST_FILE"
+    },
+    "name": {
+      "description": "Name of the fund program (e.g. Harbor Point Capital Partners IV)",
+      "type": "string"
+    },
+    "sponsor_name": {
+      "description": "Name of the sponsor or manager of the fund program",
+      "type": "string"
+    },
+    "as_of": {
+      "description": "The point-in-time represented by this OCF fund package",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Date.schema.json"
+    },
+    "generated_at": {
+      "description": "Timestamp of when the package was generated",
+      "type": "string",
+      "format": "date-time"
+    },
+    "comments": {
+      "title": "Fund Package - Comment Array",
+      "description": "Unstructured text comments related to and stored for the fund package",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "fund_entities_files": {
+      "title": "Fund Package - Fund Entities File(s) Array",
+      "description": "List of files containing the vehicles of the fund program (See separate /schema/files/FundEntitiesFile schema to validate loaded files)",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/File.schema.json"
+      }
+    },
+    "fund_interest_classes_files": {
+      "title": "Fund Package - Fund Interest Classes File(s) Array",
+      "description": "List of files containing fund interest classes (See separate /schema/files/FundInterestClassesFile schema to validate loaded files)",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/File.schema.json"
+      }
+    },
+    "fund_distribution_waterfalls_files": {
+      "title": "Fund Package - Fund Distribution Waterfalls File(s) Array",
+      "description": "List of files containing distribution waterfalls (See separate /schema/files/FundDistributionWaterfallsFile schema to validate loaded files)",
+      "type": "array",
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/File.schema.json"
+      }
+    },
+    "stakeholders_files": {
+      "title": "Fund Package - Stakeholders File(s) Array",
+      "description": "List of files containing the stakeholders (investors, the sponsor and its personnel, and structure vehicles that hold interests) of the fund program (See separate /schema/files/StakeholdersFile schema to validate loaded files)",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/File.schema.json"
+      }
+    },
+    "vesting_terms_files": {
+      "title": "Fund Package - Vesting Terms File(s) Array",
+      "description": "List of files containing vesting terms, e.g. for carried interest points (See separate /schema/files/VestingTermsFile schema to validate loaded files)",
+      "type": "array",
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/File.schema.json"
+      }
+    },
+    "financings_files": {
+      "title": "Fund Package - Financings File(s) Array",
+      "description": "List of files containing closings, each recorded as a Financing object listing the FundInterestIssuance ids admitted at that closing (See separate /schema/files/FinancingsFile schema to validate loaded files)",
+      "type": "array",
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/File.schema.json"
+      }
+    },
+    "fund_side_letters_files": {
+      "title": "Fund Package - Fund Side Letters File(s) Array",
+      "description": "List of files containing side letters (See separate /schema/files/FundSideLettersFile schema to validate loaded files)",
+      "type": "array",
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/File.schema.json"
+      }
+    },
+    "fund_portfolio_investments_files": {
+      "title": "Fund Package - Fund Portfolio Investments File(s) Array",
+      "description": "List of files containing portfolio investments (See separate /schema/files/FundPortfolioInvestmentsFile schema to validate loaded files)",
+      "type": "array",
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/File.schema.json"
+      }
+    },
+    "fund_transactions_files": {
+      "title": "Fund Package - Fund Transactions File(s) Array",
+      "description": "List of files containing fund transactions, indexed from the file containing the first such object created to the file containing the last (See separate /schema/files/FundTransactionsFile schema to validate loaded files)",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/File.schema.json"
+      }
+    }
+  },
+  "required": [
+    "ocf_version",
+    "file_type",
+    "name",
+    "as_of",
+    "generated_at",
+    "fund_entities_files",
+    "fund_interest_classes_files",
+    "stakeholders_files",
+    "fund_transactions_files"
+  ],
+  "additionalProperties": false,
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/files/FundManifestFile.schema.json"
+}

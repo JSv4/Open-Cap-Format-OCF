@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/ManagementFeeTerms.schema.json",
+  "title": "Type - Management Fee Terms",
+  "description": "Type representation of the management fee terms of a class of fund interests",
+  "type": "object",
+  "properties": {
+    "periods": {
+      "title": "Management Fee Terms - Period Array",
+      "description": "Fee schedule periods in chronological order",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/ManagementFeePeriod.schema.json"
+      }
+    },
+    "payment_frequency": {
+      "description": "How often the fee is paid",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/AccrualPeriodType.schema.json"
+    },
+    "paid_in_advance": {
+      "description": "True if the fee is paid at the start of each payment period, false if in arrears",
+      "type": "boolean"
+    },
+    "offset_percentage": {
+      "description": "Share of transaction, monitoring, director and similar fees received by the manager that reduces the management fee (e.g. 1 for a 100% offset)",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Percentage.schema.json"
+    }
+  },
+  "additionalProperties": false,
+  "required": ["periods"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/types/ManagementFeeTerms.schema.json"
+}

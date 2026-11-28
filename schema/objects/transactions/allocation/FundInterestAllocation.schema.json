@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/objects/transactions/allocation/FundInterestAllocation.schema.json",
+  "title": "Object - Fund Interest Allocation Transaction",
+  "description": "Object describing the allocation of income, gain, loss, fees and expenses to the capital account of a fund interest for a period. The `date` is the last day of the period",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/Object.schema.json"
+    },
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/transactions/Transaction.schema.json"
+    },
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/transactions/SecurityTransaction.schema.json"
+    }
+  ],
+  "properties": {
+    "object_type": {
+      "const": "TX_FUND_INTEREST_ALLOCATION"
+    },
+    "period_start_date": {
+      "description": "First day of the allocation period",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Date.schema.json"
+    },
+    "components": {
+      "title": "Fund Interest Allocation - Component Array",
+      "description": "Amounts allocated, by category",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundAllocationComponent.schema.json"
+      }
+    },
+    "id": {},
+    "comments": {},
+    "date": {},
+    "security_id": {}
+  },
+  "additionalProperties": false,
+  "required": ["period_start_date", "components"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/objects/transactions/allocation/FundInterestAllocation.schema.json"
+}

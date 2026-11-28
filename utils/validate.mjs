@@ -212,9 +212,14 @@ export async function validateOcfDirectory(
         console.log(`\tFile Type URI: ${uriLookupForFileType[obj.file_type]}`);
       }
 
-      // if file is manifest, just validate against the manifest schema
-      if (obj.file_type === "OCF_MANIFEST_FILE") {
+      // if file is a manifest (company or fund), just validate against its file schema
+      if (!obj.hasOwnProperty("items")) {
         const validator = ajv.getSchema(uriLookupForFileType[obj.file_type]);
+        if (!validator) {
+          throw new Error(
+            `Unknown file_type "${obj.file_type}" in ${ocf_paths[i]}`
+          );
+        }
         const valid = validator(obj);
 
         if (!valid) {

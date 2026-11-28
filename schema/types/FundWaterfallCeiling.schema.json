@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundWaterfallCeiling.schema.json",
+  "title": "Type - Fund Waterfall Ceiling",
+  "description": "Type representation of the point at which a carried interest split tier stops applying, e.g. once the investor has received three times its contributed capital",
+  "type": "object",
+  "properties": {
+    "metric": {
+      "description": "Metric that is measured",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundWaterfallCeilingMetricType.schema.json"
+    },
+    "value": {
+      "description": "Threshold value of the metric: a multiple (e.g. 3 for 3.0x) or a decimal rate (e.g. 0.25 for a 25% IRR)",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Numeric.schema.json"
+    }
+  },
+  "additionalProperties": false,
+  "required": ["metric", "value"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/types/FundWaterfallCeiling.schema.json"
+}

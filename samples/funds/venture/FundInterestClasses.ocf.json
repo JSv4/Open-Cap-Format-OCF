@@ -1,0 +1,105 @@
+{
+  "file_type": "OCF_FUND_INTEREST_CLASSES_FILE",
+  "items": [
+    {
+      "object_type": "FUND_INTEREST_CLASS",
+      "id": "cls-nw-ii-lp",
+      "fund_entity_id": "nw-fund-ii",
+      "name": "Limited Partner Interests",
+      "class_type": "LIMITED_PARTNER",
+      "currency": "USD",
+      "minimum_commitment": {
+        "amount": "1000000.00",
+        "currency": "USD"
+      },
+      "management_fee_terms": {
+        "periods": [
+          {
+            "rate": "0.025",
+            "basis": "COMMITTED_CAPITAL",
+            "starts_on": "INITIAL_CLOSING"
+          },
+          {
+            "rate": "0.0225",
+            "basis": "COMMITTED_CAPITAL",
+            "starts_on": "INVESTMENT_PERIOD_END",
+            "annual_rate_reduction": "0.0025"
+          }
+        ],
+        "payment_frequency": "QUARTERLY",
+        "paid_in_advance": true,
+        "offset_percentage": "1"
+      },
+      "distribution_waterfall_id": "wf-nw-ii"
+    },
+    {
+      "object_type": "FUND_INTEREST_CLASS",
+      "id": "cls-nw-ii-gp",
+      "fund_entity_id": "nw-fund-ii",
+      "name": "General Partner Interest",
+      "class_type": "GENERAL_PARTNER",
+      "currency": "USD"
+    },
+    {
+      "object_type": "FUND_INTEREST_CLASS",
+      "id": "cls-nw-founders-lp",
+      "fund_entity_id": "nw-founders-ii",
+      "name": "Limited Partner Interests",
+      "class_type": "LIMITED_PARTNER",
+      "currency": "USD",
+      "minimum_commitment": {
+        "amount": "250000.00",
+        "currency": "USD"
+      },
+      "management_fee_terms": {
+        "periods": [
+          {
+            "rate": "0.01",
+            "basis": "COMMITTED_CAPITAL",
+            "starts_on": "INITIAL_CLOSING"
+          }
+        ],
+        "payment_frequency": "QUARTERLY",
+        "paid_in_advance": true
+      },
+      "distribution_waterfall_id": "wf-nw-founders"
+    },
+    {
+      "object_type": "FUND_INTEREST_CLASS",
+      "id": "cls-nw-founders-gp",
+      "fund_entity_id": "nw-founders-ii",
+      "name": "General Partner Interest",
+      "class_type": "GENERAL_PARTNER",
+      "currency": "USD"
+    },
+    {
+      "object_type": "FUND_INTEREST_CLASS",
+      "id": "cls-nw-spv-units",
+      "fund_entity_id": "nw-spv-falcon",
+      "name": "Class A Units",
+      "class_type": "LIMITED_PARTNER",
+      "currency": "USD",
+      "quantity_unit": "UNITS",
+      "authorized_quantity": "10000000",
+      "distribution_waterfall_id": "wf-nw-spv"
+    },
+    {
+      "object_type": "FUND_INTEREST_CLASS",
+      "id": "cls-nw-spv-mm",
+      "fund_entity_id": "nw-spv-falcon",
+      "name": "Managing Member Interest",
+      "class_type": "GENERAL_PARTNER",
+      "currency": "USD"
+    },
+    {
+      "object_type": "FUND_INTEREST_CLASS",
+      "id": "cls-nw-gp-carry",
+      "fund_entity_id": "nw-gp",
+      "name": "Carried Interest Points",
+      "class_type": "CARRIED_INTEREST",
+      "currency": "USD",
+      "quantity_unit": "POINTS",
+      "authorized_quantity": "100"
+    }
+  ]
+}

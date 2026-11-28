@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/objects/transactions/issuance/FundInterestIssuance.schema.json",
+  "title": "Object - Fund Interest Issuance Transaction",
+  "description": "Object describing the issuance of an interest in a fund vehicle to a stakeholder, typically the admission of an investor at a closing. The `date` is the date of admission",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/Object.schema.json"
+    },
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/transactions/Transaction.schema.json"
+    },
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/transactions/SecurityTransaction.schema.json"
+    },
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/transactions/issuance/Issuance.schema.json"
+    }
+  ],
+  "properties": {
+    "object_type": {
+      "const": "TX_FUND_INTEREST_ISSUANCE"
+    },
+    "fund_interest_class_id": {
+      "description": "Identifier of the FundInterestClass of this interest",
+      "type": "string"
+    },
+    "commitment_amount": {
+      "description": "Capital commitment of the interest. Use an amount of 0 for interests without a commitment (e.g. carry points)",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Monetary.schema.json"
+    },
+    "quantity": {
+      "description": "Units, shares or points of the interest, as denominated by the class's `quantity_unit`",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Numeric.schema.json"
+    },
+    "investor_profile": {
+      "description": "Investor attributes represented in the subscription",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundInvestorProfile.schema.json"
+    },
+    "vesting_terms_id": {
+      "description": "Identifier of the VestingTerms to which this interest is subject (e.g. vesting of carry points). If not present, the interest is fully vested on issuance",
+      "type": "string"
+    },
+    "id": {},
+    "comments": {},
+    "date": {},
+    "security_id": {},
+    "custom_id": {},
+    "stakeholder_id": {},
+    "board_approval_date": {},
+    "stockholder_approval_date": {},
+    "consideration_text": {},
+    "security_law_exemptions": {}
+  },
+  "additionalProperties": false,
+  "required": ["fund_interest_class_id", "commitment_amount"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/objects/transactions/issuance/FundInterestIssuance.schema.json"
+}

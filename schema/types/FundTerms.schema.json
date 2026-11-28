@@ -1,0 +1,76 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundTerms.schema.json",
+  "title": "Type - Fund Terms",
+  "description": "Type representation of the principal fundraising and lifecycle terms of an investing vehicle, as set out in its limited partnership agreement or equivalent",
+  "type": "object",
+  "properties": {
+    "strategy": {
+      "description": "Investment strategy of the vehicle",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundStrategyType.schema.json"
+    },
+    "vintage_year": {
+      "description": "Vintage year of the vehicle (typically the year of first closing or first investment)",
+      "type": "integer",
+      "minimum": 1900
+    },
+    "target_commitments": {
+      "description": "Target aggregate capital commitments",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Monetary.schema.json"
+    },
+    "hard_cap": {
+      "description": "Maximum aggregate capital commitments, measured across this vehicle and its parallel vehicles",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Monetary.schema.json"
+    },
+    "minimum_commitment": {
+      "description": "Minimum capital commitment of an investor, subject to waiver",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Monetary.schema.json"
+    },
+    "gp_commitment_percentage": {
+      "description": "General partner commitment as a percentage of aggregate commitments",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Percentage.schema.json"
+    },
+    "gp_commitment_amount": {
+      "description": "General partner commitment as a fixed amount",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Monetary.schema.json"
+    },
+    "final_closing_deadline": {
+      "description": "Period after which no further closings may be held",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundTermPeriod.schema.json"
+    },
+    "investment_period": {
+      "description": "Investment (commitment) period",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundTermPeriod.schema.json"
+    },
+    "term": {
+      "description": "Term of the vehicle before extensions",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundTermPeriod.schema.json"
+    },
+    "term_extensions": {
+      "title": "Fund Terms - Term Extension Array",
+      "description": "Permitted extensions of the term, in the order they may be exercised",
+      "type": "array",
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundTermExtension.schema.json"
+      }
+    },
+    "recycling_cap_percentage": {
+      "description": "Maximum amount of distributions that may be recalled and reinvested, as a percentage of aggregate commitments",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Percentage.schema.json"
+    },
+    "organizational_expense_cap": {
+      "description": "Cap on organizational and offering expenses borne by investors",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Monetary.schema.json"
+    },
+    "key_person_stakeholder_ids": {
+      "title": "Fund Terms - Key Person Stakeholder ID Array",
+      "description": "Identifiers of the Stakeholders who are key persons of the vehicle",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/types/FundTerms.schema.json"
+}

@@ -1,0 +1,49 @@
+{
+  "file_type": "OCF_FUND_SIDE_LETTERS_FILE",
+  "items": [
+    {
+      "object_type": "FUND_SIDE_LETTER",
+      "id": "sl-hp-summit",
+      "stakeholder_id": "sh-summit",
+      "fund_entity_ids": ["hp-fund-iv"],
+      "date": "2021-02-01",
+      "provisions": [
+        {
+          "provision_type": "MANAGEMENT_FEE_DISCOUNT",
+          "description": "First-close anchor discount: management fee of 1.75% per annum during the investment period.",
+          "management_fee_rate": "0.0175"
+        },
+        {
+          "provision_type": "CARRIED_INTEREST_DISCOUNT",
+          "description": "First-close anchor discount: carried interest of 15% (with a corresponding catch-up target).",
+          "carried_interest_percentage": "0.15"
+        },
+        {
+          "provision_type": "CO_INVESTMENT_RIGHTS",
+          "description": "Priority co-investment allocation of up to $25,000,000 per transaction, without fee or carried interest."
+        },
+        {
+          "provision_type": "ADVISORY_COMMITTEE_SEAT",
+          "description": "The investor may appoint one member of the Limited Partner Advisory Committee."
+        }
+      ]
+    },
+    {
+      "object_type": "FUND_SIDE_LETTER",
+      "id": "sl-hp-ironwood",
+      "stakeholder_id": "sh-ironwood",
+      "fund_entity_ids": ["hp-fund-iv", "hp-coinvest"],
+      "date": "2021-02-01",
+      "provisions": [
+        {
+          "provision_type": "REGULATORY",
+          "description": "The General Partner will operate the Partnership so that it qualifies as a venture capital operating company (VCOC) under the ERISA plan asset regulations."
+        },
+        {
+          "provision_type": "REPORTING",
+          "description": "Quarterly ILPA-template fee and expense reporting."
+        }
+      ]
+    }
+  ]
+}

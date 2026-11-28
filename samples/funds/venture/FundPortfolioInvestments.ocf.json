@@ -1,0 +1,44 @@
+{
+  "file_type": "OCF_FUND_PORTFOLIO_INVESTMENTS_FILE",
+  "items": [
+    {
+      "object_type": "FUND_PORTFOLIO_INVESTMENT",
+      "id": "pi-falcon",
+      "name": "Falcon Robotics",
+      "portfolio_company_legal_name": "Falcon Robotics, Inc.",
+      "initial_investment_date": "2023-04-03",
+      "participations": [
+        {
+          "fund_entity_id": "nw-fund-ii",
+          "cost": {
+            "amount": "10000000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "fund_entity_id": "nw-founders-ii",
+          "cost": {
+            "amount": "150000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "fund_entity_id": "nw-spv-falcon",
+          "cost": {
+            "amount": "5000000.00",
+            "currency": "USD"
+          }
+        }
+      ],
+      "ocf_reference": {
+        "issuer_id": "falcon-robotics-inc",
+        "stakeholder_id": "northwind-ventures-fund-ii",
+        "security_ids": [
+          "falcon-seed-preferred-1",
+          "falcon-series-a-preferred-4"
+        ],
+        "manifest_uri": "ocf://falcon-robotics/Manifest.ocf.json"
+      }
+    }
+  ]
+}

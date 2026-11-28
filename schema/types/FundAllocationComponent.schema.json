@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundAllocationComponent.schema.json",
+  "title": "Type - Fund Allocation Component",
+  "description": "Type representation of a single category of income, gain, loss, fee or expense allocated to a capital account",
+  "type": "object",
+  "properties": {
+    "allocation_type": {
+      "description": "Category of the allocation",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundAllocationType.schema.json"
+    },
+    "amount": {
+      "description": "Signed amount allocated: positive amounts increase the capital account, negative amounts decrease it",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Monetary.schema.json"
+    }
+  },
+  "additionalProperties": false,
+  "required": ["allocation_type", "amount"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/types/FundAllocationComponent.schema.json"
+}

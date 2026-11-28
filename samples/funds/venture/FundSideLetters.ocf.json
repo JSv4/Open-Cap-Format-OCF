@@ -1,0 +1,40 @@
+{
+  "file_type": "OCF_FUND_SIDE_LETTERS_FILE",
+  "items": [
+    {
+      "object_type": "FUND_SIDE_LETTER",
+      "id": "sl-nw-lakeshore",
+      "stakeholder_id": "sh-lakeshore",
+      "fund_entity_ids": ["nw-fund-ii"],
+      "date": "2023-03-15",
+      "provisions": [
+        {
+          "provision_type": "MANAGEMENT_FEE_DISCOUNT",
+          "description": "Management fee of 2.25% per annum of commitments during the investment period in recognition of a $40,000,000 commitment.",
+          "management_fee_rate": "0.0225"
+        },
+        {
+          "provision_type": "ADVISORY_COMMITTEE_SEAT",
+          "description": "The investor may appoint one member of the Limited Partner Advisory Committee."
+        },
+        {
+          "provision_type": "MOST_FAVORED_NATION",
+          "description": "The investor may elect the benefit of side letter provisions granted to investors with commitments equal to or less than its own."
+        }
+      ]
+    },
+    {
+      "object_type": "FUND_SIDE_LETTER",
+      "id": "sl-nw-granite",
+      "stakeholder_id": "sh-granite",
+      "fund_entity_ids": ["nw-fund-ii"],
+      "date": "2023-09-15",
+      "provisions": [
+        {
+          "provision_type": "REGULATORY",
+          "description": "The General Partner will use reasonable best efforts to ensure that benefit plan investors hold less than 25% of each class of interests in the Partnership, so that its assets are not plan assets under ERISA."
+        }
+      ]
+    }
+  ]
+}

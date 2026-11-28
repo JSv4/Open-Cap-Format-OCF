@@ -1,0 +1,103 @@
+{
+  "file_type": "OCF_STAKEHOLDERS_FILE",
+  "items": [
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-lakeshore",
+      "name": {
+        "legal_name": "Lakeshore University Endowment"
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-bayview",
+      "name": {
+        "legal_name": "Bayview County Employees' Retirement System"
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-meridian",
+      "name": {
+        "legal_name": "Meridian Family Office LLC"
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-granite",
+      "name": {
+        "legal_name": "Granite Manufacturing Co. Retirement Plan"
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-northbridge",
+      "name": {
+        "legal_name": "Northbridge Secondary Partners III, L.P."
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-priya",
+      "name": {
+        "legal_name": "Priya Raman",
+        "first_name": "Priya",
+        "last_name": "Raman"
+      },
+      "stakeholder_type": "INDIVIDUAL",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-marcus",
+      "name": {
+        "legal_name": "Marcus Webb",
+        "first_name": "Marcus",
+        "last_name": "Webb"
+      },
+      "stakeholder_type": "INDIVIDUAL",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-alice",
+      "name": {
+        "legal_name": "Alice Chen",
+        "first_name": "Alice",
+        "last_name": "Chen"
+      },
+      "stakeholder_type": "INDIVIDUAL",
+      "current_relationship": "EXECUTIVE"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-ben",
+      "name": {
+        "legal_name": "Ben Okafor",
+        "first_name": "Ben",
+        "last_name": "Okafor"
+      },
+      "stakeholder_type": "INDIVIDUAL",
+      "current_relationship": "EXECUTIVE"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-nw-gp",
+      "name": {
+        "legal_name": "Northwind Ventures Partners II, LLC"
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "OTHER"
+    }
+  ]
+}

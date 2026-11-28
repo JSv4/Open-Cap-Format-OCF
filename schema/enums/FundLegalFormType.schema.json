@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundLegalFormType.schema.json",
+  "title": "Enum - Fund Legal Form Type",
+  "description": "Enumeration of the broad legal forms of fund vehicles. Use the entity's `legal_form_text` for the jurisdiction-specific form (e.g. Cayman Islands exempted limited partnership, Luxembourg SCSp)",
+  "type": "string",
+  "enum": [
+    "LIMITED_PARTNERSHIP",
+    "LIMITED_LIABILITY_COMPANY",
+    "CORPORATION",
+    "TRUST",
+    "OTHER"
+  ],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/enums/FundLegalFormType.schema.json"
+}

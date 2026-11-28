@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/objects/transactions/default/FundInterestDefault.schema.json",
+  "title": "Object - Fund Interest Default Transaction",
+  "description": "Object describing an investor's failure to fund a capital call",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/Object.schema.json"
+    },
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/transactions/Transaction.schema.json"
+    },
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/transactions/SecurityTransaction.schema.json"
+    }
+  ],
+  "properties": {
+    "object_type": {
+      "const": "TX_FUND_INTEREST_DEFAULT"
+    },
+    "capital_call_id": {
+      "description": "Identifier of the FundCapitalCall that was not funded",
+      "type": "string"
+    },
+    "amount_in_default": {
+      "description": "Amount that was not funded",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Monetary.schema.json"
+    },
+    "remedies": {
+      "title": "Fund Interest Default - Remedy Array",
+      "description": "Remedies imposed by the general partner",
+      "type": "array",
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundDefaultRemedyType.schema.json"
+      }
+    },
+    "cure_deadline": {
+      "description": "Date by which the default may be cured",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Date.schema.json"
+    },
+    "id": {},
+    "comments": {},
+    "date": {},
+    "security_id": {}
+  },
+  "additionalProperties": false,
+  "required": ["capital_call_id", "amount_in_default"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/objects/transactions/default/FundInterestDefault.schema.json"
+}

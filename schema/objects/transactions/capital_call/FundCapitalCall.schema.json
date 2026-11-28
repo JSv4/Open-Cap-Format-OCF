@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/objects/transactions/capital_call/FundCapitalCall.schema.json",
+  "title": "Object - Fund Capital Call Transaction",
+  "description": "Object describing a capital call (drawdown) notice issued by a fund vehicle. The `date` is the notice date. Each investor's funding is recorded with a FundInterestContribution and any failure to fund with a FundInterestDefault",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/Object.schema.json"
+    },
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/transactions/Transaction.schema.json"
+    },
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/transactions/FundEntityTransaction.schema.json"
+    }
+  ],
+  "properties": {
+    "object_type": {
+      "const": "TX_FUND_CAPITAL_CALL"
+    },
+    "call_number": {
+      "description": "Sequential number of the call",
+      "type": "integer",
+      "minimum": 1
+    },
+    "due_date": {
+      "description": "Date by which capital must be contributed",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Date.schema.json"
+    },
+    "amount": {
+      "description": "Aggregate amount called",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Monetary.schema.json"
+    },
+    "components": {
+      "title": "Fund Capital Call - Component Array",
+      "description": "Breakdown of the call by purpose",
+      "type": "array",
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundCapitalCallComponent.schema.json"
+      }
+    },
+    "fund_interest_class_ids": {
+      "title": "Fund Capital Call - Fund Interest Class ID Array",
+      "description": "Classes from which capital is called. If absent, capital is called from all classes with unfunded commitments",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "id": {},
+    "comments": {},
+    "date": {},
+    "fund_entity_id": {}
+  },
+  "additionalProperties": false,
+  "required": ["due_date", "amount"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/objects/transactions/capital_call/FundCapitalCall.schema.json"
+}

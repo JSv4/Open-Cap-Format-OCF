@@ -1,0 +1,29 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/waterfall_tiers/ReturnOfCapitalTier.schema.json",
+  "title": "Waterfall Tier - Return of Capital",
+  "description": "Distributions are made 100% to the investor until it has received an amount equal to the capital described by `basis`",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/types/waterfall_tiers/WaterfallTier.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "RETURN_OF_CAPITAL"
+    },
+    "description": {},
+    "basis": {
+      "description": "Capital that must be returned before the next tier",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundReturnOfCapitalBasisType.schema.json"
+    },
+    "includes_fees_and_expenses": {
+      "description": "True if contributions used to pay management fees and fund expenses are returned in this tier",
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false,
+  "required": ["type", "basis"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/types/waterfall_tiers/ReturnOfCapitalTier.schema.json"
+}

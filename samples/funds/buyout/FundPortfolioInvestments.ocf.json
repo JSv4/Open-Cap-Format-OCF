@@ -1,0 +1,66 @@
+{
+  "file_type": "OCF_FUND_PORTFOLIO_INVESTMENTS_FILE",
+  "items": [
+    {
+      "object_type": "FUND_PORTFOLIO_INVESTMENT",
+      "id": "pi-atlas",
+      "name": "Project Atlas",
+      "portfolio_company_legal_name": "Atlas Logistics Holdings, LLC",
+      "initial_investment_date": "2021-03-15",
+      "participations": [
+        {
+          "fund_entity_id": "hp-fund-iv",
+          "cost": {
+            "amount": "77000000.00",
+            "currency": "USD"
+          },
+          "percentage": "0.5"
+        },
+        {
+          "fund_entity_id": "hp-lux",
+          "cost": {
+            "amount": "16000000.00",
+            "currency": "EUR"
+          },
+          "percentage": "0.24"
+        },
+        {
+          "fund_entity_id": "hp-coinvest",
+          "cost": {
+            "amount": "40000000.00",
+            "currency": "USD"
+          },
+          "percentage": "0.26"
+        }
+      ],
+      "ocf_reference": {
+        "issuer_id": "atlas-logistics-holdings",
+        "stakeholder_id": "harbor-point-capital-partners-iv",
+        "security_ids": ["atlas-class-a-units-1"]
+      }
+    },
+    {
+      "object_type": "FUND_PORTFOLIO_INVESTMENT",
+      "id": "pi-beacon",
+      "name": "Project Beacon",
+      "portfolio_company_legal_name": "Beacon Health Services, Inc.",
+      "initial_investment_date": "2022-03-15",
+      "participations": [
+        {
+          "fund_entity_id": "hp-fund-iv",
+          "cost": {
+            "amount": "57750000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "fund_entity_id": "hp-lux",
+          "cost": {
+            "amount": "12000000.00",
+            "currency": "EUR"
+          }
+        }
+      ]
+    }
+  ]
+}

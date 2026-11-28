@@ -1,0 +1,137 @@
+{
+  "file_type": "OCF_STAKEHOLDERS_FILE",
+  "items": [
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-summit",
+      "name": {
+        "legal_name": "Summit State Teachers' Retirement System"
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-ironwood",
+      "name": {
+        "legal_name": "Ironwood Industries Pension Trust"
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-harmon",
+      "name": {
+        "legal_name": "Harmon Mutual Insurance Company"
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-crestline",
+      "name": {
+        "legal_name": "Crestline Holdings LLC"
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-kestrel",
+      "name": {
+        "legal_name": "Kestrel Sovereign Investment Authority"
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-aurora",
+      "name": {
+        "legal_name": "Aurora Science Foundation"
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-rheinland",
+      "name": {
+        "legal_name": "Rheinland Professional Pension Scheme"
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-calder",
+      "name": {
+        "legal_name": "Calder Assurances SA"
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-hp-gp",
+      "name": {
+        "legal_name": "Harbor Point Capital GP IV, L.P."
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "OTHER"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-hp-cayman",
+      "name": {
+        "legal_name": "Harbor Point Capital Partners IV (Cayman) Feeder, L.P."
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "INVESTOR"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-hp-carry",
+      "name": {
+        "legal_name": "Harbor Point IV Carry Partners, L.P."
+      },
+      "stakeholder_type": "INSTITUTION",
+      "current_relationship": "OTHER"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-dana",
+      "name": {
+        "legal_name": "Dana Whitfield",
+        "first_name": "Dana",
+        "last_name": "Whitfield"
+      },
+      "stakeholder_type": "INDIVIDUAL",
+      "current_relationship": "EXECUTIVE"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-eli",
+      "name": {
+        "legal_name": "Eli Navarro",
+        "first_name": "Eli",
+        "last_name": "Navarro"
+      },
+      "stakeholder_type": "INDIVIDUAL",
+      "current_relationship": "EXECUTIVE"
+    },
+    {
+      "object_type": "STAKEHOLDER",
+      "id": "sh-farah",
+      "name": {
+        "legal_name": "Farah Siddiqui",
+        "first_name": "Farah",
+        "last_name": "Siddiqui"
+      },
+      "stakeholder_type": "INDIVIDUAL",
+      "current_relationship": "EXECUTIVE"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "file_type": "OCF_FUND_ENTITIES_FILE",
+  "items": [
+    {
+      "object_type": "FUND_ENTITY",
+      "id": "nw-mgmt",
+      "legal_name": "Northwind Ventures Management, LLC",
+      "short_name": "Northwind Ventures",
+      "entity_type": "MANAGEMENT_COMPANY",
+      "legal_form": "LIMITED_LIABILITY_COMPANY",
+      "formation_date": "2016-05-02",
+      "country_of_formation": "US",
+      "country_subdivision_of_formation": "DE",
+      "tax_classification": "PARTNERSHIP",
+      "base_currency": "USD",
+      "relationships": [
+        {
+          "relationship_type": "INVESTMENT_MANAGER_OF",
+          "related_fund_entity_id": "nw-fund-ii"
+        },
+        {
+          "relationship_type": "INVESTMENT_MANAGER_OF",
+          "related_fund_entity_id": "nw-founders-ii"
+        },
+        {
+          "relationship_type": "INVESTMENT_MANAGER_OF",
+          "related_fund_entity_id": "nw-spv-falcon"
+        }
+      ],
+      "regulatory_exemptions": [
+        {
+          "description": "Investment Advisers Act of 1940 Rule 203(l)-1 (venture capital fund adviser exemption)",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "FUND_ENTITY",
+      "id": "nw-gp",
+      "legal_name": "Northwind Ventures Partners II, LLC",
+      "entity_type": "GENERAL_PARTNER",
+      "legal_form": "LIMITED_LIABILITY_COMPANY",
+      "formation_date": "2022-11-01",
+      "country_of_formation": "US",
+      "country_subdivision_of_formation": "DE",
+      "tax_classification": "PARTNERSHIP",
+      "base_currency": "USD",
+      "relationships": [
+        {
+          "relationship_type": "GENERAL_PARTNER_OF",
+          "related_fund_entity_id": "nw-fund-ii"
+        },
+        {
+          "relationship_type": "GENERAL_PARTNER_OF",
+          "related_fund_entity_id": "nw-founders-ii"
+        },
+        {
+          "relationship_type": "GENERAL_PARTNER_OF",
+          "related_fund_entity_id": "nw-spv-falcon"
+        }
+      ],
+      "stakeholder_id": "sh-nw-gp",
+      "comments": [
+        "Receives carried interest from each Northwind vehicle and allocates it to its members as carried interest points."
+      ]
+    },
+    {
+      "object_type": "FUND_ENTITY",
+      "id": "nw-fund-ii",
+      "legal_name": "Northwind Ventures Fund II, L.P.",
+      "short_name": "Fund II",
+      "entity_type": "MAIN_FUND",
+      "legal_form": "LIMITED_PARTNERSHIP",
+      "formation_date": "2022-11-01",
+      "country_of_formation": "US",
+      "country_subdivision_of_formation": "DE",
+      "tax_classification": "PARTNERSHIP",
+      "base_currency": "USD",
+      "fund_terms": {
+        "strategy": "VENTURE_CAPITAL",
+        "vintage_year": 2023,
+        "target_commitments": {
+          "amount": "150000000.00",
+          "currency": "USD"
+        },
+        "hard_cap": {
+          "amount": "200000000.00",
+          "currency": "USD"
+        },
+        "minimum_commitment": {
+          "amount": "1000000.00",
+          "currency": "USD"
+        },
+        "gp_commitment_amount": {
+          "amount": "2000000.00",
+          "currency": "USD"
+        },
+        "final_closing_deadline": {
+          "length": 12,
+          "period_type": "MONTHS",
+          "measured_from": "INITIAL_CLOSING"
+        },
+        "investment_period": {
+          "length": 5,
+          "period_type": "YEARS",
+          "measured_from": "INITIAL_CLOSING"
+        },
+        "term": {
+          "length": 10,
+          "period_type": "YEARS",
+          "measured_from": "INITIAL_CLOSING"
+        },
+        "term_extensions": [
+          {
+            "length": 1,
+            "period_type": "YEARS",
+            "consent": "GENERAL_PARTNER_DISCRETION"
+          },
+          {
+            "length": 1,
+            "period_type": "YEARS",
+            "consent": "ADVISORY_COMMITTEE_CONSENT"
+          }
+        ],
+        "recycling_cap_percentage": "0.2",
+        "organizational_expense_cap": {
+          "amount": "750000.00",
+          "currency": "USD"
+        },
+        "key_person_stakeholder_ids": ["sh-alice", "sh-ben"]
+      },
+      "regulatory_exemptions": [
+        {
+          "description": "Investment Company Act of 1940 Section 3(c)(7)",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "FUND_ENTITY",
+      "id": "nw-founders-ii",
+      "legal_name": "Northwind Ventures Founders Fund II, L.P.",
+      "short_name": "Founders Fund II",
+      "entity_type": "PARALLEL_FUND",
+      "legal_form": "LIMITED_PARTNERSHIP",
+      "formation_date": "2022-11-01",
+      "country_of_formation": "US",
+      "country_subdivision_of_formation": "DE",
+      "tax_classification": "PARTNERSHIP",
+      "base_currency": "USD",
+      "relationships": [
+        {
+          "relationship_type": "PARALLEL_TO",
+          "related_fund_entity_id": "nw-fund-ii"
+        }
+      ],
+      "fund_terms": {
+        "strategy": "VENTURE_CAPITAL",
+        "vintage_year": 2023,
+        "minimum_commitment": {
+          "amount": "250000.00",
+          "currency": "USD"
+        }
+      },
+      "regulatory_exemptions": [
+        {
+          "description": "Investment Company Act of 1940 Section 3(c)(1)",
+          "jurisdiction": "US"
+        }
+      ],
+      "comments": [
+        "Entrepreneurs' fund for portfolio founders and friends of the firm; invests side-by-side with Fund II on reduced economics."
+      ]
+    },
+    {
+      "object_type": "FUND_ENTITY",
+      "id": "nw-spv-falcon",
+      "legal_name": "Northwind Falcon Opportunity SPV, LLC",
+      "entity_type": "SPECIAL_PURPOSE_VEHICLE",
+      "legal_form": "LIMITED_LIABILITY_COMPANY",
+      "formation_date": "2024-04-10",
+      "country_of_formation": "US",
+      "country_subdivision_of_formation": "DE",
+      "tax_classification": "PARTNERSHIP",
+      "base_currency": "USD",
+      "relationships": [
+        {
+          "relationship_type": "CO_INVESTMENT_VEHICLE_OF",
+          "related_fund_entity_id": "nw-fund-ii"
+        }
+      ],
+      "fund_terms": {
+        "strategy": "CO_INVESTMENT",
+        "vintage_year": 2024
+      }
+    }
+  ]
+}

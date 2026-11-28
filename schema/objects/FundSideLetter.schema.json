@@ -1,0 +1,56 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/objects/FundSideLetter.schema.json",
+  "title": "Object - Fund Side Letter",
+  "description": "Object describing a side letter between one or more fund vehicles and an investor, and the provisions it grants",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/Object.schema.json"
+    }
+  ],
+  "properties": {
+    "object_type": {
+      "const": "FUND_SIDE_LETTER"
+    },
+    "stakeholder_id": {
+      "description": "Identifier of the Stakeholder party to the side letter",
+      "type": "string"
+    },
+    "fund_entity_ids": {
+      "title": "Fund Side Letter - Fund Entity ID Array",
+      "description": "Identifiers of the FundEntity objects party to the side letter",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "security_ids": {
+      "title": "Fund Side Letter - Security ID Array",
+      "description": "Identifiers of the specific fund interests the side letter applies to. If absent, it applies to all of the investor's interests in the listed vehicles",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "date": {
+      "description": "Date the side letter was executed",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Date.schema.json"
+    },
+    "provisions": {
+      "title": "Fund Side Letter - Provision Array",
+      "description": "Provisions granted by the side letter",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundSideLetterProvision.schema.json"
+      }
+    },
+    "id": {},
+    "comments": {}
+  },
+  "additionalProperties": false,
+  "required": ["stakeholder_id", "fund_entity_ids", "date", "provisions"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/objects/FundSideLetter.schema.json"
+}

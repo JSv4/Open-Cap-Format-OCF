@@ -1,0 +1,291 @@
+{
+  "file_type": "OCF_FUND_ENTITIES_FILE",
+  "items": [
+    {
+      "object_type": "FUND_ENTITY",
+      "id": "hp-mgmt",
+      "legal_name": "Harbor Point Capital Management LP",
+      "short_name": "Harbor Point Capital",
+      "entity_type": "MANAGEMENT_COMPANY",
+      "legal_form": "LIMITED_PARTNERSHIP",
+      "formation_date": "2009-03-02",
+      "country_of_formation": "US",
+      "country_subdivision_of_formation": "DE",
+      "tax_classification": "PARTNERSHIP",
+      "base_currency": "USD",
+      "relationships": [
+        {
+          "relationship_type": "INVESTMENT_MANAGER_OF",
+          "related_fund_entity_id": "hp-fund-iv"
+        },
+        {
+          "relationship_type": "INVESTMENT_MANAGER_OF",
+          "related_fund_entity_id": "hp-lux"
+        },
+        {
+          "relationship_type": "INVESTMENT_MANAGER_OF",
+          "related_fund_entity_id": "hp-cayman"
+        },
+        {
+          "relationship_type": "INVESTMENT_MANAGER_OF",
+          "related_fund_entity_id": "hp-coinvest"
+        }
+      ]
+    },
+    {
+      "object_type": "FUND_ENTITY",
+      "id": "hp-ugp",
+      "legal_name": "Harbor Point Capital GP IV Ltd.",
+      "entity_type": "GENERAL_PARTNER",
+      "legal_form": "CORPORATION",
+      "legal_form_text": "Cayman Islands exempted company",
+      "formation_date": "2020-09-14",
+      "country_of_formation": "KY",
+      "tax_classification": "DISREGARDED_ENTITY",
+      "relationships": [
+        {
+          "relationship_type": "GENERAL_PARTNER_OF",
+          "related_fund_entity_id": "hp-gp"
+        }
+      ]
+    },
+    {
+      "object_type": "FUND_ENTITY",
+      "id": "hp-gp",
+      "legal_name": "Harbor Point Capital GP IV, L.P.",
+      "entity_type": "GENERAL_PARTNER",
+      "legal_form": "LIMITED_PARTNERSHIP",
+      "legal_form_text": "Cayman Islands exempted limited partnership",
+      "formation_date": "2020-09-14",
+      "country_of_formation": "KY",
+      "tax_classification": "PARTNERSHIP",
+      "base_currency": "USD",
+      "relationships": [
+        {
+          "relationship_type": "GENERAL_PARTNER_OF",
+          "related_fund_entity_id": "hp-fund-iv"
+        },
+        {
+          "relationship_type": "GENERAL_PARTNER_OF",
+          "related_fund_entity_id": "hp-cayman"
+        },
+        {
+          "relationship_type": "GENERAL_PARTNER_OF",
+          "related_fund_entity_id": "hp-coinvest"
+        },
+        {
+          "relationship_type": "GENERAL_PARTNER_OF",
+          "related_fund_entity_id": "hp-carry"
+        }
+      ],
+      "stakeholder_id": "sh-hp-gp"
+    },
+    {
+      "object_type": "FUND_ENTITY",
+      "id": "hp-lux-gp",
+      "legal_name": "Harbor Point IV GP S.à r.l.",
+      "entity_type": "GENERAL_PARTNER",
+      "legal_form": "LIMITED_LIABILITY_COMPANY",
+      "legal_form_text": "Luxembourg société à responsabilité limitée",
+      "formation_date": "2020-10-01",
+      "country_of_formation": "LU",
+      "tax_classification": "CORPORATION",
+      "base_currency": "EUR",
+      "relationships": [
+        {
+          "relationship_type": "GENERAL_PARTNER_OF",
+          "related_fund_entity_id": "hp-lux"
+        }
+      ]
+    },
+    {
+      "object_type": "FUND_ENTITY",
+      "id": "hp-fund-iv",
+      "legal_name": "Harbor Point Capital Partners IV, L.P.",
+      "short_name": "Fund IV",
+      "entity_type": "MAIN_FUND",
+      "legal_form": "LIMITED_PARTNERSHIP",
+      "formation_date": "2020-09-14",
+      "country_of_formation": "US",
+      "country_subdivision_of_formation": "DE",
+      "tax_classification": "PARTNERSHIP",
+      "base_currency": "USD",
+      "fund_terms": {
+        "strategy": "BUYOUT",
+        "vintage_year": 2021,
+        "target_commitments": {
+          "amount": "500000000.00",
+          "currency": "USD"
+        },
+        "hard_cap": {
+          "amount": "600000000.00",
+          "currency": "USD"
+        },
+        "minimum_commitment": {
+          "amount": "5000000.00",
+          "currency": "USD"
+        },
+        "gp_commitment_percentage": "0.01",
+        "final_closing_deadline": {
+          "length": 18,
+          "period_type": "MONTHS",
+          "measured_from": "INITIAL_CLOSING"
+        },
+        "investment_period": {
+          "length": 5,
+          "period_type": "YEARS",
+          "measured_from": "INITIAL_CLOSING",
+          "end_date": "2026-02-01"
+        },
+        "term": {
+          "length": 10,
+          "period_type": "YEARS",
+          "measured_from": "FINAL_CLOSING"
+        },
+        "term_extensions": [
+          {
+            "length": 1,
+            "period_type": "YEARS",
+            "consent": "GENERAL_PARTNER_DISCRETION"
+          },
+          {
+            "length": 1,
+            "period_type": "YEARS",
+            "consent": "ADVISORY_COMMITTEE_CONSENT"
+          }
+        ],
+        "recycling_cap_percentage": "0.15",
+        "organizational_expense_cap": {
+          "amount": "3000000.00",
+          "currency": "USD"
+        },
+        "key_person_stakeholder_ids": ["sh-dana", "sh-eli"]
+      },
+      "regulatory_exemptions": [
+        {
+          "description": "Investment Company Act of 1940 Section 3(c)(7)",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "FUND_ENTITY",
+      "id": "hp-lux",
+      "legal_name": "Harbor Point Capital Partners IV (Lux) SCSp",
+      "short_name": "Fund IV (Lux)",
+      "entity_type": "PARALLEL_FUND",
+      "legal_form": "LIMITED_PARTNERSHIP",
+      "legal_form_text": "Luxembourg special limited partnership (société en commandite spéciale)",
+      "formation_date": "2020-10-01",
+      "country_of_formation": "LU",
+      "tax_classification": "PARTNERSHIP",
+      "base_currency": "EUR",
+      "relationships": [
+        {
+          "relationship_type": "PARALLEL_TO",
+          "related_fund_entity_id": "hp-fund-iv"
+        }
+      ],
+      "fund_terms": {
+        "strategy": "BUYOUT",
+        "vintage_year": 2021,
+        "minimum_commitment": {
+          "amount": "5000000.00",
+          "currency": "EUR"
+        }
+      },
+      "regulatory_exemptions": [
+        {
+          "description": "Alternative Investment Fund Managers Directive (2011/61/EU) - EU AIF marketed under Article 31",
+          "jurisdiction": "EU"
+        }
+      ]
+    },
+    {
+      "object_type": "FUND_ENTITY",
+      "id": "hp-cayman",
+      "legal_name": "Harbor Point Capital Partners IV (Cayman) Feeder, L.P.",
+      "entity_type": "FEEDER_FUND",
+      "legal_form": "LIMITED_PARTNERSHIP",
+      "legal_form_text": "Cayman Islands exempted limited partnership",
+      "formation_date": "2020-09-14",
+      "country_of_formation": "KY",
+      "tax_classification": "PARTNERSHIP",
+      "base_currency": "USD",
+      "relationships": [
+        {
+          "relationship_type": "FEEDER_INTO",
+          "related_fund_entity_id": "hp-fund-iv"
+        }
+      ],
+      "stakeholder_id": "sh-hp-cayman",
+      "comments": ["Feeder for non-US and US tax-exempt investors."]
+    },
+    {
+      "object_type": "FUND_ENTITY",
+      "id": "hp-blocker",
+      "legal_name": "HP IV Atlas Blocker Corp.",
+      "entity_type": "BLOCKER",
+      "legal_form": "CORPORATION",
+      "formation_date": "2021-03-01",
+      "country_of_formation": "US",
+      "country_subdivision_of_formation": "DE",
+      "tax_classification": "CORPORATION",
+      "base_currency": "USD",
+      "relationships": [
+        {
+          "relationship_type": "BLOCKER_FOR",
+          "related_fund_entity_id": "hp-cayman"
+        }
+      ],
+      "comments": [
+        "Holds the feeder's look-through share of Atlas Logistics Holdings, LLC, an operating partnership that generates effectively connected income."
+      ]
+    },
+    {
+      "object_type": "FUND_ENTITY",
+      "id": "hp-coinvest",
+      "legal_name": "Harbor Point IV Co-Invest (Atlas), L.P.",
+      "entity_type": "CO_INVESTMENT_VEHICLE",
+      "legal_form": "LIMITED_PARTNERSHIP",
+      "formation_date": "2021-03-01",
+      "country_of_formation": "US",
+      "country_subdivision_of_formation": "DE",
+      "tax_classification": "PARTNERSHIP",
+      "base_currency": "USD",
+      "relationships": [
+        {
+          "relationship_type": "CO_INVESTMENT_VEHICLE_OF",
+          "related_fund_entity_id": "hp-fund-iv"
+        }
+      ],
+      "fund_terms": {
+        "strategy": "CO_INVESTMENT",
+        "vintage_year": 2021
+      }
+    },
+    {
+      "object_type": "FUND_ENTITY",
+      "id": "hp-carry",
+      "legal_name": "Harbor Point IV Carry Partners, L.P.",
+      "entity_type": "CARRY_VEHICLE",
+      "legal_form": "LIMITED_PARTNERSHIP",
+      "formation_date": "2020-09-14",
+      "country_of_formation": "US",
+      "country_subdivision_of_formation": "DE",
+      "tax_classification": "PARTNERSHIP",
+      "base_currency": "USD",
+      "relationships": [
+        {
+          "relationship_type": "CARRY_VEHICLE_OF",
+          "related_fund_entity_id": "hp-fund-iv"
+        },
+        {
+          "relationship_type": "CARRY_VEHICLE_OF",
+          "related_fund_entity_id": "hp-lux"
+        }
+      ],
+      "stakeholder_id": "sh-hp-carry"
+    }
+  ]
+}

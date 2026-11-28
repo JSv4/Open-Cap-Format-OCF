@@ -101,3 +101,11 @@ We are working on sample tooling to interact with compressed \*.ocf.zip files.
 **You can also break out the various OCF Types and OCF Objects and make those available separately
 via API or other, suitable mechanism. The key part of OCF is the data structure, not the container
 itself, though, to ensure complete cap table integrity, a full cap table export is recommended.**
+
+## Fund Packages
+
+OCF also models private equity and venture capital fund programs: the vehicles in a fund structure,
+the interests they issue, their fee and waterfall terms, and the closings, capital calls,
+distributions, transfers and defaults from which a fund cap table is derived. A fund package has its
+own manifest (`OCF_FUND_MANIFEST_FILE`) and six fund file types, alongside the stakeholder, vesting
+terms and financing files described above. See [Fund Structures and Fund Cap Tables](./Funds.md).

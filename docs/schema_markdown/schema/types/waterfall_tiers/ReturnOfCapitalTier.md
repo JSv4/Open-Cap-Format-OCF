@@ -1,0 +1,20 @@
+### Waterfall Tier - Return of Capital
+
+`https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/waterfall_tiers/ReturnOfCapitalTier.schema.json`
+
+_Distributions are made 100% to the investor until it has received an amount equal to the capital described by `basis`_
+
+**Data Type:** `OCF TYPE`
+
+**Properties:**
+
+| Property                   | Type                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Description                                                                                   | Required   |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | ---------- |
+| type                       | **Constant:** `RETURN_OF_CAPITAL`                                                                                                                                                                                                                                                                                                                                                                                                                                            | Scalar Constant                                                                               | `REQUIRED` |
+| description                | `STRING`                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | Optional summary or text of the tier from the governing document                              | -          |
+| basis                      | `Enum - Fund Return Of Capital Basis Type`</br></br>_Description:_ Enumeration of the capital returned in a return-of-capital waterfall tier: ALL_CONTRIBUTED_CAPITAL (all capital contributions, typical of whole-fund waterfalls) or REALIZED_INVESTMENT_CAPITAL (contributions attributable to realized and written-off investments, typical of deal-by-deal waterfalls)</br></br>**ONE OF:** </br>&bull; ALL_CONTRIBUTED_CAPITAL </br>&bull; REALIZED_INVESTMENT_CAPITAL | Capital that must be returned before the next tier                                            | `REQUIRED` |
+| includes_fees_and_expenses | `BOOLEAN`                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | True if contributions used to pay management fees and fund expenses are returned in this tier | -          |
+
+**Source Code:** [schema/types/waterfall_tiers/ReturnOfCapitalTier](../../../../../schema/types/waterfall_tiers/ReturnOfCapitalTier.schema.json)
+
+Copyright © 2026 Open Cap Table Coalition.

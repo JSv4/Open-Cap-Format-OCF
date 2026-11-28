@@ -1,0 +1,2741 @@
+{
+  "file_type": "OCF_FUND_TRANSACTIONS_FILE",
+  "items": [
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hp-summit",
+      "security_id": "sec-hp-summit",
+      "custom_id": "LP-001",
+      "date": "2021-02-01",
+      "stakeholder_id": "sh-summit",
+      "fund_interest_class_id": "cls-hp-iv-lp",
+      "commitment_amount": {
+        "amount": "150000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "PUBLIC_PENSION",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR", "QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": true,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hp-ironwood",
+      "security_id": "sec-hp-ironwood",
+      "custom_id": "LP-002",
+      "date": "2021-02-01",
+      "stakeholder_id": "sh-ironwood",
+      "fund_interest_class_id": "cls-hp-iv-lp",
+      "commitment_amount": {
+        "amount": "100000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "CORPORATE_PENSION",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR", "QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": true,
+        "is_tax_exempt": true,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hp-cayman",
+      "security_id": "sec-hp-cayman",
+      "custom_id": "LP-003",
+      "date": "2021-02-01",
+      "stakeholder_id": "sh-hp-cayman",
+      "fund_interest_class_id": "cls-hp-iv-lp",
+      "commitment_amount": {
+        "amount": "60000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "OTHER",
+        "regulatory_statuses": ["QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": false,
+        "tax_jurisdiction": "KY"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hp-gp",
+      "security_id": "sec-hp-gp",
+      "custom_id": "GP-1",
+      "date": "2021-02-01",
+      "stakeholder_id": "sh-hp-gp",
+      "fund_interest_class_id": "cls-hp-iv-gp",
+      "commitment_amount": {
+        "amount": "5000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "SPONSOR",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR", "QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": false,
+        "tax_jurisdiction": "KY"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hp-iv-slp",
+      "security_id": "sec-hp-iv-slp",
+      "custom_id": "SLP-1",
+      "date": "2021-02-01",
+      "stakeholder_id": "sh-hp-carry",
+      "fund_interest_class_id": "cls-hp-iv-slp",
+      "commitment_amount": {
+        "amount": "0.00",
+        "currency": "USD"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hpc-kestrel",
+      "security_id": "sec-hpc-kestrel",
+      "custom_id": "CLP-001",
+      "date": "2021-02-01",
+      "stakeholder_id": "sh-kestrel",
+      "fund_interest_class_id": "cls-hp-cayman-lp",
+      "commitment_amount": {
+        "amount": "40000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "SOVEREIGN_WEALTH_FUND",
+        "regulatory_statuses": ["QUALIFIED_PURCHASER", "NON_US_PERSON"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": true,
+        "tax_jurisdiction": "SG"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Regulation S under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hpc-aurora",
+      "security_id": "sec-hpc-aurora",
+      "custom_id": "CLP-002",
+      "date": "2021-02-01",
+      "stakeholder_id": "sh-aurora",
+      "fund_interest_class_id": "cls-hp-cayman-lp",
+      "commitment_amount": {
+        "amount": "20000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "FOUNDATION",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR", "QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": true,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hpl-rheinland",
+      "security_id": "sec-hpl-rheinland",
+      "custom_id": "ELP-001",
+      "date": "2021-02-01",
+      "stakeholder_id": "sh-rheinland",
+      "fund_interest_class_id": "cls-hp-lux-lp",
+      "commitment_amount": {
+        "amount": "50000000.00",
+        "currency": "EUR"
+      },
+      "investor_profile": {
+        "investor_type": "CORPORATE_PENSION",
+        "regulatory_statuses": ["PROFESSIONAL_INVESTOR", "NON_US_PERSON"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": true,
+        "tax_jurisdiction": "DE"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Regulation S under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hpl-slp",
+      "security_id": "sec-hpl-slp",
+      "custom_id": "ESLP-1",
+      "date": "2021-02-01",
+      "stakeholder_id": "sh-hp-carry",
+      "fund_interest_class_id": "cls-hp-lux-slp",
+      "commitment_amount": {
+        "amount": "0.00",
+        "currency": "EUR"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hp-carry-dana",
+      "security_id": "sec-hp-carry-dana",
+      "custom_id": "CP-DANA",
+      "date": "2021-02-01",
+      "stakeholder_id": "sh-dana",
+      "fund_interest_class_id": "cls-hp-carry-points",
+      "commitment_amount": {
+        "amount": "0.00",
+        "currency": "USD"
+      },
+      "quantity": "50",
+      "investor_profile": {
+        "investor_type": "SPONSOR",
+        "regulatory_statuses": ["KNOWLEDGEABLE_EMPLOYEE"]
+      },
+      "vesting_terms_id": "vt-hp-carry",
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_VESTING_START",
+      "id": "vs-hp-carry-dana",
+      "date": "2021-02-01",
+      "security_id": "sec-hp-carry-dana",
+      "vesting_condition_id": "vesting-start"
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hp-carry-eli",
+      "security_id": "sec-hp-carry-eli",
+      "custom_id": "CP-ELI",
+      "date": "2021-02-01",
+      "stakeholder_id": "sh-eli",
+      "fund_interest_class_id": "cls-hp-carry-points",
+      "commitment_amount": {
+        "amount": "0.00",
+        "currency": "USD"
+      },
+      "quantity": "30",
+      "investor_profile": {
+        "investor_type": "SPONSOR",
+        "regulatory_statuses": ["KNOWLEDGEABLE_EMPLOYEE"]
+      },
+      "vesting_terms_id": "vt-hp-carry",
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_VESTING_START",
+      "id": "vs-hp-carry-eli",
+      "date": "2021-02-01",
+      "security_id": "sec-hp-carry-eli",
+      "vesting_condition_id": "vesting-start"
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hp-carry-farah",
+      "security_id": "sec-hp-carry-farah",
+      "custom_id": "CP-FARAH",
+      "date": "2021-02-01",
+      "stakeholder_id": "sh-farah",
+      "fund_interest_class_id": "cls-hp-carry-points",
+      "commitment_amount": {
+        "amount": "0.00",
+        "currency": "USD"
+      },
+      "quantity": "20",
+      "investor_profile": {
+        "investor_type": "SPONSOR",
+        "regulatory_statuses": ["KNOWLEDGEABLE_EMPLOYEE"]
+      },
+      "vesting_terms_id": "vt-hp-carry",
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_VESTING_START",
+      "id": "vs-hp-carry-farah",
+      "date": "2021-02-01",
+      "security_id": "sec-hp-carry-farah",
+      "vesting_condition_id": "vesting-start"
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hpx-ironwood",
+      "security_id": "sec-hpx-ironwood",
+      "custom_id": "CI-1",
+      "date": "2021-03-15",
+      "stakeholder_id": "sh-ironwood",
+      "fund_interest_class_id": "cls-hp-coinvest-lp",
+      "commitment_amount": {
+        "amount": "15000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "CORPORATE_PENSION",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR", "QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": true,
+        "is_tax_exempt": true,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hpx-summit",
+      "security_id": "sec-hpx-summit",
+      "custom_id": "CI-2",
+      "date": "2021-03-15",
+      "stakeholder_id": "sh-summit",
+      "fund_interest_class_id": "cls-hp-coinvest-lp",
+      "commitment_amount": {
+        "amount": "25000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "PUBLIC_PENSION",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR", "QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": true,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hpx-ironwood-1",
+      "date": "2021-03-15",
+      "security_id": "sec-hpx-ironwood",
+      "amount": {
+        "amount": "15000000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "15000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hpx-summit-1",
+      "date": "2021-03-15",
+      "security_id": "sec-hpx-summit",
+      "amount": {
+        "amount": "25000000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "25000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hp-harmon",
+      "security_id": "sec-hp-harmon",
+      "custom_id": "LP-004",
+      "date": "2021-08-02",
+      "stakeholder_id": "sh-harmon",
+      "fund_interest_class_id": "cls-hp-iv-lp",
+      "commitment_amount": {
+        "amount": "50000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "INSURANCE_COMPANY",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR", "QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": false,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hp-crestline",
+      "security_id": "sec-hp-crestline",
+      "custom_id": "LP-005",
+      "date": "2021-08-02",
+      "stakeholder_id": "sh-crestline",
+      "fund_interest_class_id": "cls-hp-iv-lp",
+      "commitment_amount": {
+        "amount": "20000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "FAMILY_OFFICE",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR", "QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": false,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hpl-calder",
+      "security_id": "sec-hpl-calder",
+      "custom_id": "ELP-002",
+      "date": "2021-08-02",
+      "stakeholder_id": "sh-calder",
+      "fund_interest_class_id": "cls-hp-lux-lp",
+      "commitment_amount": {
+        "amount": "30000000.00",
+        "currency": "EUR"
+      },
+      "investor_profile": {
+        "investor_type": "INSURANCE_COMPANY",
+        "regulatory_statuses": ["PROFESSIONAL_INVESTOR", "NON_US_PERSON"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": false,
+        "tax_jurisdiction": "FR"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Regulation S under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_CAPITAL_CALL",
+      "id": "call-hpc-1",
+      "date": "2021-09-01",
+      "fund_entity_id": "hp-cayman",
+      "call_number": 1,
+      "due_date": "2021-09-13",
+      "amount": {
+        "amount": "13200000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "BRIDGE_FACILITY_REPAYMENT",
+          "amount": {
+            "amount": "12000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "300000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "900000.00",
+            "currency": "USD"
+          }
+        }
+      ],
+      "fund_interest_class_ids": ["cls-hp-cayman-lp"]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hpc-kestrel-1",
+      "date": "2021-09-13",
+      "security_id": "sec-hpc-kestrel",
+      "capital_call_id": "call-hpc-1",
+      "amount": {
+        "amount": "8800000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "BRIDGE_FACILITY_REPAYMENT",
+          "amount": {
+            "amount": "8000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "200000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "600000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hpc-aurora-1",
+      "date": "2021-09-13",
+      "security_id": "sec-hpc-aurora",
+      "capital_call_id": "call-hpc-1",
+      "amount": {
+        "amount": "4400000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "BRIDGE_FACILITY_REPAYMENT",
+          "amount": {
+            "amount": "4000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "100000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "300000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_CAPITAL_CALL",
+      "id": "call-hp-iv-1",
+      "date": "2021-09-01",
+      "fund_entity_id": "hp-fund-iv",
+      "call_number": 1,
+      "due_date": "2021-09-15",
+      "amount": {
+        "amount": "84343750.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "BRIDGE_FACILITY_REPAYMENT",
+          "amount": {
+            "amount": "77000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "1925000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "5418750.00",
+            "currency": "USD"
+          }
+        }
+      ],
+      "fund_interest_class_ids": ["cls-hp-iv-lp", "cls-hp-iv-gp"]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hp-summit-1",
+      "date": "2021-09-15",
+      "security_id": "sec-hp-summit",
+      "capital_call_id": "call-hp-iv-1",
+      "amount": {
+        "amount": "32718750.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "BRIDGE_FACILITY_REPAYMENT",
+          "amount": {
+            "amount": "30000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "750000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "1968750.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hp-ironwood-1",
+      "date": "2021-09-15",
+      "security_id": "sec-hp-ironwood",
+      "capital_call_id": "call-hp-iv-1",
+      "amount": {
+        "amount": "22000000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "BRIDGE_FACILITY_REPAYMENT",
+          "amount": {
+            "amount": "20000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "500000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "1500000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hp-cayman-1",
+      "date": "2021-09-15",
+      "security_id": "sec-hp-cayman",
+      "capital_call_id": "call-hp-iv-1",
+      "amount": {
+        "amount": "13200000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "BRIDGE_FACILITY_REPAYMENT",
+          "amount": {
+            "amount": "12000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "300000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "900000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hp-gp-1",
+      "date": "2021-09-15",
+      "security_id": "sec-hp-gp",
+      "capital_call_id": "call-hp-iv-1",
+      "amount": {
+        "amount": "1025000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "BRIDGE_FACILITY_REPAYMENT",
+          "amount": {
+            "amount": "1000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "25000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hp-harmon-1",
+      "date": "2021-09-15",
+      "security_id": "sec-hp-harmon",
+      "capital_call_id": "call-hp-iv-1",
+      "amount": {
+        "amount": "11000000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "BRIDGE_FACILITY_REPAYMENT",
+          "amount": {
+            "amount": "10000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "250000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "750000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hp-crestline-1",
+      "date": "2021-09-15",
+      "security_id": "sec-hp-crestline",
+      "capital_call_id": "call-hp-iv-1",
+      "amount": {
+        "amount": "4400000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "BRIDGE_FACILITY_REPAYMENT",
+          "amount": {
+            "amount": "4000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "100000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "300000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_CAPITAL_CALL",
+      "id": "call-hpl-1",
+      "date": "2021-09-01",
+      "fund_entity_id": "hp-lux",
+      "call_number": 1,
+      "due_date": "2021-09-15",
+      "amount": {
+        "amount": "17600000.00",
+        "currency": "EUR"
+      },
+      "components": [
+        {
+          "purpose": "BRIDGE_FACILITY_REPAYMENT",
+          "amount": {
+            "amount": "16000000.00",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "400000.00",
+            "currency": "EUR"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "1200000.00",
+            "currency": "EUR"
+          }
+        }
+      ],
+      "fund_interest_class_ids": ["cls-hp-lux-lp"]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hpl-rheinland-1",
+      "date": "2021-09-15",
+      "security_id": "sec-hpl-rheinland",
+      "capital_call_id": "call-hpl-1",
+      "amount": {
+        "amount": "11000000.00",
+        "currency": "EUR"
+      },
+      "components": [
+        {
+          "purpose": "BRIDGE_FACILITY_REPAYMENT",
+          "amount": {
+            "amount": "10000000.00",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "250000.00",
+            "currency": "EUR"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "750000.00",
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hpl-calder-1",
+      "date": "2021-09-15",
+      "security_id": "sec-hpl-calder",
+      "capital_call_id": "call-hpl-1",
+      "amount": {
+        "amount": "6600000.00",
+        "currency": "EUR"
+      },
+      "components": [
+        {
+          "purpose": "BRIDGE_FACILITY_REPAYMENT",
+          "amount": {
+            "amount": "6000000.00",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "150000.00",
+            "currency": "EUR"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "450000.00",
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-summit-2021",
+      "date": "2021-12-31",
+      "security_id": "sec-hp-summit",
+      "period_start_date": "2021-02-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-1968750.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "-750000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-ironwood-2021",
+      "date": "2021-12-31",
+      "security_id": "sec-hp-ironwood",
+      "period_start_date": "2021-02-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-1500000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "-500000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-cayman-2021",
+      "date": "2021-12-31",
+      "security_id": "sec-hp-cayman",
+      "period_start_date": "2021-02-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-900000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "-300000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-gp-2021",
+      "date": "2021-12-31",
+      "security_id": "sec-hp-gp",
+      "period_start_date": "2021-02-01",
+      "components": [
+        {
+          "allocation_type": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "-25000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-harmon-2021",
+      "date": "2021-12-31",
+      "security_id": "sec-hp-harmon",
+      "period_start_date": "2021-02-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-750000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "-250000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-crestline-2021",
+      "date": "2021-12-31",
+      "security_id": "sec-hp-crestline",
+      "period_start_date": "2021-02-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-300000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "-100000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hpc-kestrel-2021",
+      "date": "2021-12-31",
+      "security_id": "sec-hpc-kestrel",
+      "period_start_date": "2021-02-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-600000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "-200000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hpc-aurora-2021",
+      "date": "2021-12-31",
+      "security_id": "sec-hpc-aurora",
+      "period_start_date": "2021-02-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-300000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "-100000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hpl-rheinland-2021",
+      "date": "2021-12-31",
+      "security_id": "sec-hpl-rheinland",
+      "period_start_date": "2021-02-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-750000.00",
+            "currency": "EUR"
+          }
+        },
+        {
+          "allocation_type": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "-250000.00",
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hpl-calder-2021",
+      "date": "2021-12-31",
+      "security_id": "sec-hpl-calder",
+      "period_start_date": "2021-02-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-450000.00",
+            "currency": "EUR"
+          }
+        },
+        {
+          "allocation_type": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "-150000.00",
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_CAPITAL_CALL",
+      "id": "call-hpc-2",
+      "date": "2022-03-01",
+      "fund_entity_id": "hp-cayman",
+      "call_number": 2,
+      "due_date": "2022-03-11",
+      "amount": {
+        "amount": "9600000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "9000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-beacon"
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "600000.00",
+            "currency": "USD"
+          }
+        }
+      ],
+      "fund_interest_class_ids": ["cls-hp-cayman-lp"]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hpc-kestrel-2",
+      "date": "2022-03-11",
+      "security_id": "sec-hpc-kestrel",
+      "capital_call_id": "call-hpc-2",
+      "amount": {
+        "amount": "6400000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "6000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-beacon"
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "400000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hpc-aurora-2",
+      "date": "2022-03-11",
+      "security_id": "sec-hpc-aurora",
+      "capital_call_id": "call-hpc-2",
+      "amount": {
+        "amount": "3200000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "3000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-beacon"
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "200000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_CAPITAL_CALL",
+      "id": "call-hp-iv-2",
+      "date": "2022-03-01",
+      "fund_entity_id": "hp-fund-iv",
+      "call_number": 2,
+      "due_date": "2022-03-15",
+      "amount": {
+        "amount": "61362500.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "57750000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-beacon"
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "3612500.00",
+            "currency": "USD"
+          }
+        }
+      ],
+      "fund_interest_class_ids": ["cls-hp-iv-lp", "cls-hp-iv-gp"]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hp-summit-2",
+      "date": "2022-03-15",
+      "security_id": "sec-hp-summit",
+      "capital_call_id": "call-hp-iv-2",
+      "amount": {
+        "amount": "23812500.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "22500000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-beacon"
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "1312500.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hp-ironwood-2",
+      "date": "2022-03-15",
+      "security_id": "sec-hp-ironwood",
+      "capital_call_id": "call-hp-iv-2",
+      "amount": {
+        "amount": "16000000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "15000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-beacon"
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "1000000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hp-cayman-2",
+      "date": "2022-03-15",
+      "security_id": "sec-hp-cayman",
+      "capital_call_id": "call-hp-iv-2",
+      "amount": {
+        "amount": "9600000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "9000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-beacon"
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "600000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hp-gp-2",
+      "date": "2022-03-15",
+      "security_id": "sec-hp-gp",
+      "capital_call_id": "call-hp-iv-2",
+      "amount": {
+        "amount": "750000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "750000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-beacon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hp-harmon-2",
+      "date": "2022-03-15",
+      "security_id": "sec-hp-harmon",
+      "capital_call_id": "call-hp-iv-2",
+      "amount": {
+        "amount": "8000000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "7500000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-beacon"
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "500000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_CAPITAL_CALL",
+      "id": "call-hpl-2",
+      "date": "2022-03-01",
+      "fund_entity_id": "hp-lux",
+      "call_number": 2,
+      "due_date": "2022-03-15",
+      "amount": {
+        "amount": "12800000.00",
+        "currency": "EUR"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "12000000.00",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-beacon"
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "800000.00",
+            "currency": "EUR"
+          }
+        }
+      ],
+      "fund_interest_class_ids": ["cls-hp-lux-lp"]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hpl-rheinland-2",
+      "date": "2022-03-15",
+      "security_id": "sec-hpl-rheinland",
+      "capital_call_id": "call-hpl-2",
+      "amount": {
+        "amount": "8000000.00",
+        "currency": "EUR"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "7500000.00",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-beacon"
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "500000.00",
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-hpl-calder-2",
+      "date": "2022-03-15",
+      "security_id": "sec-hpl-calder",
+      "capital_call_id": "call-hpl-2",
+      "amount": {
+        "amount": "4800000.00",
+        "currency": "EUR"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "4500000.00",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-beacon"
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "300000.00",
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DEFAULT",
+      "id": "def-hp-crestline-2",
+      "date": "2022-03-16",
+      "security_id": "sec-hp-crestline",
+      "capital_call_id": "call-hp-iv-2",
+      "amount_in_default": {
+        "amount": "3200000.00",
+        "currency": "USD"
+      },
+      "remedies": ["COMMITMENT_REDUCTION", "LOSS_OF_VOTING_RIGHTS"],
+      "cure_deadline": "2022-03-25"
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_COMMITMENT_ADJUSTMENT",
+      "id": "adj-hp-crestline",
+      "date": "2022-04-01",
+      "security_id": "sec-hp-crestline",
+      "new_commitment_amount": {
+        "amount": "4400000.00",
+        "currency": "USD"
+      },
+      "reason_text": "Default remedy under Section 3.6(b) of the Partnership Agreement: commitment reduced to aggregate capital contributions"
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-summit-2022h1",
+      "date": "2022-06-30",
+      "security_id": "sec-hp-summit",
+      "period_start_date": "2022-01-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-1312500.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-ironwood-2022h1",
+      "date": "2022-06-30",
+      "security_id": "sec-hp-ironwood",
+      "period_start_date": "2022-01-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-1000000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-cayman-2022h1",
+      "date": "2022-06-30",
+      "security_id": "sec-hp-cayman",
+      "period_start_date": "2022-01-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-600000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-harmon-2022h1",
+      "date": "2022-06-30",
+      "security_id": "sec-hp-harmon",
+      "period_start_date": "2022-01-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-500000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hpc-kestrel-2022h1",
+      "date": "2022-06-30",
+      "security_id": "sec-hpc-kestrel",
+      "period_start_date": "2022-01-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-400000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hpc-aurora-2022h1",
+      "date": "2022-06-30",
+      "security_id": "sec-hpc-aurora",
+      "period_start_date": "2022-01-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-200000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hpl-rheinland-2022h1",
+      "date": "2022-06-30",
+      "security_id": "sec-hpl-rheinland",
+      "period_start_date": "2022-01-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-500000.00",
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hpl-calder-2022h1",
+      "date": "2022-06-30",
+      "security_id": "sec-hpl-calder",
+      "period_start_date": "2022-01-01",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-300000.00",
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-hp-carry-farah-2",
+      "security_id": "sec-hp-carry-farah-2",
+      "custom_id": "CP-FARAH-V",
+      "date": "2024-02-01",
+      "stakeholder_id": "sh-farah",
+      "fund_interest_class_id": "cls-hp-carry-points",
+      "commitment_amount": {
+        "amount": "0.00",
+        "currency": "USD"
+      },
+      "quantity": "12",
+      "investor_profile": {
+        "investor_type": "SPONSOR",
+        "regulatory_statuses": ["KNOWLEDGEABLE_EMPLOYEE"]
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ],
+      "comments": ["Vested points retained on departure."]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CANCELLATION",
+      "id": "can-hp-carry-farah",
+      "date": "2024-02-01",
+      "security_id": "sec-hp-carry-farah",
+      "commitment_amount": {
+        "amount": "0.00",
+        "currency": "USD"
+      },
+      "balance_security_id": "sec-hp-carry-farah-2",
+      "reason_text": "Forfeiture of 8 unvested carried interest points on departure under Section 4.2 of the Carry Partnership Agreement"
+    },
+    {
+      "object_type": "TX_FUND_LIFECYCLE_EVENT",
+      "id": "life-hp-fund-iv-ip-end",
+      "date": "2026-02-01",
+      "fund_entity_id": "hp-fund-iv",
+      "event_type": "INVESTMENT_PERIOD_TERMINATION",
+      "consent": "AUTOMATIC",
+      "description": "Investment period expired on the fifth anniversary of the initial closing; management fee steps down to 1.5% of invested capital."
+    },
+    {
+      "object_type": "TX_FUND_LIFECYCLE_EVENT",
+      "id": "life-hp-lux-ip-end",
+      "date": "2026-02-01",
+      "fund_entity_id": "hp-lux",
+      "event_type": "INVESTMENT_PERIOD_TERMINATION",
+      "consent": "AUTOMATIC",
+      "description": "Investment period expired on the fifth anniversary of the initial closing; management fee steps down to 1.5% of invested capital."
+    },
+    {
+      "object_type": "TX_FUND_DISTRIBUTION",
+      "id": "dist-hp-iv-1",
+      "date": "2026-03-02",
+      "fund_entity_id": "hp-fund-iv",
+      "distribution_number": 1,
+      "amount": {
+        "amount": "269500000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "142506250.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "PREFERRED_RETURN",
+          "amount": {
+            "amount": "54699910.82",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "49663526.68",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CATCH_UP",
+          "amount": {
+            "amount": "12062294.38",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "10568018.12",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-hp-summit-1",
+      "date": "2026-03-02",
+      "security_id": "sec-hp-summit",
+      "fund_distribution_id": "dist-hp-iv-1",
+      "amount": {
+        "amount": "97729687.50",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "56531250.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "PREFERRED_RETURN",
+          "amount": {
+            "amount": "21932493.29",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "19265944.21",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-hp-ironwood-1",
+      "date": "2026-03-02",
+      "security_id": "sec-hp-ironwood",
+      "fund_distribution_id": "dist-hp-iv-1",
+      "amount": {
+        "amount": "63600000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "38000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "PREFERRED_RETURN",
+          "amount": {
+            "amount": "14743259.30",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "10856740.70",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-hp-cayman-1",
+      "date": "2026-03-02",
+      "security_id": "sec-hp-cayman",
+      "fund_distribution_id": "dist-hp-iv-1",
+      "amount": {
+        "amount": "38160000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "22800000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "PREFERRED_RETURN",
+          "amount": {
+            "amount": "8845955.58",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "6514044.42",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-hp-harmon-1",
+      "date": "2026-03-02",
+      "security_id": "sec-hp-harmon",
+      "fund_distribution_id": "dist-hp-iv-1",
+      "amount": {
+        "amount": "31800000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "19000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "PREFERRED_RETURN",
+          "amount": {
+            "amount": "7371629.65",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "5428370.35",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-hp-crestline-1",
+      "date": "2026-03-02",
+      "security_id": "sec-hp-crestline",
+      "fund_distribution_id": "dist-hp-iv-1",
+      "amount": {
+        "amount": "12080000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "4400000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "PREFERRED_RETURN",
+          "amount": {
+            "amount": "1806573.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "5873427.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-hp-gp-1",
+      "date": "2026-03-02",
+      "security_id": "sec-hp-gp",
+      "fund_distribution_id": "dist-hp-iv-1",
+      "amount": {
+        "amount": "3500000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "1775000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "1725000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-hp-slp-1",
+      "date": "2026-03-02",
+      "security_id": "sec-hp-iv-slp",
+      "fund_distribution_id": "dist-hp-iv-1",
+      "amount": {
+        "amount": "22630312.50",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "CATCH_UP",
+          "amount": {
+            "amount": "3870439.99",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-hp-summit",
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "3399872.51",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-hp-summit",
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CATCH_UP",
+          "amount": {
+            "amount": "3685814.83",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-hp-ironwood",
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "2714185.17",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-hp-ironwood",
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CATCH_UP",
+          "amount": {
+            "amount": "2211488.90",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-hp-cayman",
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "1628511.10",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-hp-cayman",
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CATCH_UP",
+          "amount": {
+            "amount": "1842907.41",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-hp-harmon",
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "1357092.59",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-hp-harmon",
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CATCH_UP",
+          "amount": {
+            "amount": "451643.25",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-hp-crestline",
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "1468356.75",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-hp-crestline",
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_DISTRIBUTION",
+      "id": "dist-hpc-1",
+      "date": "2026-03-04",
+      "fund_entity_id": "hp-cayman",
+      "distribution_number": 1,
+      "amount": {
+        "amount": "38160000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "22800000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "PREFERRED_RETURN",
+          "amount": {
+            "amount": "8845955.58",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "6514044.42",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-hpc-kestrel-1",
+      "date": "2026-03-04",
+      "security_id": "sec-hpc-kestrel",
+      "fund_distribution_id": "dist-hpc-1",
+      "amount": {
+        "amount": "25440000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "15200000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "PREFERRED_RETURN",
+          "amount": {
+            "amount": "5897303.72",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "4342696.28",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-hpc-aurora-1",
+      "date": "2026-03-04",
+      "security_id": "sec-hpc-aurora",
+      "fund_distribution_id": "dist-hpc-1",
+      "amount": {
+        "amount": "12720000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "7600000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "PREFERRED_RETURN",
+          "amount": {
+            "amount": "2948651.86",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "2171348.14",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_DISTRIBUTION",
+      "id": "dist-hpl-1",
+      "date": "2026-03-02",
+      "fund_entity_id": "hp-lux",
+      "distribution_number": 1,
+      "amount": {
+        "amount": "56000000.00",
+        "currency": "EUR"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "30400000.00",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "PREFERRED_RETURN",
+          "amount": {
+            "amount": "11794607.44",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "8685392.56",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CATCH_UP",
+          "amount": {
+            "amount": "2948651.86",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "2171348.14",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-hpl-rheinland-1",
+      "date": "2026-03-02",
+      "security_id": "sec-hpl-rheinland",
+      "fund_distribution_id": "dist-hpl-1",
+      "amount": {
+        "amount": "31800000.00",
+        "currency": "EUR"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "19000000.00",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "PREFERRED_RETURN",
+          "amount": {
+            "amount": "7371629.65",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "5428370.35",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-hpl-calder-1",
+      "date": "2026-03-02",
+      "security_id": "sec-hpl-calder",
+      "fund_distribution_id": "dist-hpl-1",
+      "amount": {
+        "amount": "19080000.00",
+        "currency": "EUR"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "11400000.00",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "PREFERRED_RETURN",
+          "amount": {
+            "amount": "4422977.79",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "3257022.21",
+            "currency": "EUR"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-hpl-slp-1",
+      "date": "2026-03-02",
+      "security_id": "sec-hpl-slp",
+      "fund_distribution_id": "dist-hpl-1",
+      "amount": {
+        "amount": "5120000.00",
+        "currency": "EUR"
+      },
+      "components": [
+        {
+          "distribution_type": "CATCH_UP",
+          "amount": {
+            "amount": "1842907.41",
+            "currency": "EUR"
+          },
+          "attributable_security_id": "sec-hpl-rheinland",
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "1357092.59",
+            "currency": "EUR"
+          },
+          "attributable_security_id": "sec-hpl-rheinland",
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CATCH_UP",
+          "amount": {
+            "amount": "1105744.45",
+            "currency": "EUR"
+          },
+          "attributable_security_id": "sec-hpl-calder",
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "814255.55",
+            "currency": "EUR"
+          },
+          "attributable_security_id": "sec-hpl-calder",
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_DISTRIBUTION",
+      "id": "dist-hpx-1",
+      "date": "2026-03-02",
+      "fund_entity_id": "hp-coinvest",
+      "distribution_number": 1,
+      "amount": {
+        "amount": "140000000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "40000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "100000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-hpx-ironwood-1",
+      "date": "2026-03-02",
+      "security_id": "sec-hpx-ironwood",
+      "fund_distribution_id": "dist-hpx-1",
+      "amount": {
+        "amount": "52500000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "15000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "37500000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-hpx-summit-1",
+      "date": "2026-03-02",
+      "security_id": "sec-hpx-summit",
+      "fund_distribution_id": "dist-hpx-1",
+      "amount": {
+        "amount": "87500000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "25000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "62500000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-atlas"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-summit-2026q1",
+      "date": "2026-03-31",
+      "security_id": "sec-hp-summit",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "75000000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-7270312.50",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-ironwood-2026q1",
+      "date": "2026-03-31",
+      "security_id": "sec-hp-ironwood",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "50000000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-6400000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-cayman-2026q1",
+      "date": "2026-03-31",
+      "security_id": "sec-hp-cayman",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "30000000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-3840000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-harmon-2026q1",
+      "date": "2026-03-31",
+      "security_id": "sec-hp-harmon",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "25000000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-3200000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-crestline-2026q1",
+      "date": "2026-03-31",
+      "security_id": "sec-hp-crestline",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "10000000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-1920000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-gp-2026q1",
+      "date": "2026-03-31",
+      "security_id": "sec-hp-gp",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "2500000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hp-slp-2026q1",
+      "date": "2026-03-31",
+      "security_id": "sec-hp-iv-slp",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "22630312.50",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hpc-kestrel-2026q1",
+      "date": "2026-03-31",
+      "security_id": "sec-hpc-kestrel",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "20000000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-2560000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hpc-aurora-2026q1",
+      "date": "2026-03-31",
+      "security_id": "sec-hpc-aurora",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "10000000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-1280000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hpl-rheinland-2026q1",
+      "date": "2026-03-31",
+      "security_id": "sec-hpl-rheinland",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "25000000.00",
+            "currency": "EUR"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-3200000.00",
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hpl-calder-2026q1",
+      "date": "2026-03-31",
+      "security_id": "sec-hpl-calder",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "15000000.00",
+            "currency": "EUR"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-1920000.00",
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hpl-slp-2026q1",
+      "date": "2026-03-31",
+      "security_id": "sec-hpl-slp",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "5120000.00",
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hpx-ironwood-2026q1",
+      "date": "2026-03-31",
+      "security_id": "sec-hpx-ironwood",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "37500000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-hpx-summit-2026q1",
+      "date": "2026-03-31",
+      "security_id": "sec-hpx-summit",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "62500000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "file_type": "OCF_FUND_DISTRIBUTION_WATERFALLS_FILE",
+  "items": [
+    {
+      "object_type": "FUND_DISTRIBUTION_WATERFALL",
+      "id": "wf-hp-iv",
+      "name": "Fund IV Waterfall",
+      "waterfall_type": "WHOLE_FUND",
+      "tiers": [
+        {
+          "type": "RETURN_OF_CAPITAL",
+          "basis": "ALL_CONTRIBUTED_CAPITAL",
+          "includes_fees_and_expenses": true
+        },
+        {
+          "type": "PREFERRED_RETURN",
+          "rate": "0.08",
+          "compounding_type": "COMPOUNDING",
+          "compounding_period": "ANNUAL",
+          "day_count_convention": "ACTUAL_365",
+          "description": "An 8% per annum return, compounded annually, on unreturned Capital Contributions from the date each was made"
+        },
+        {
+          "type": "CATCH_UP",
+          "general_partner_percentage": "1",
+          "target_carried_interest_percentage": "0.2"
+        },
+        {
+          "type": "CARRIED_INTEREST_SPLIT",
+          "carried_interest_percentage": "0.2"
+        }
+      ],
+      "clawback": {
+        "applies": true,
+        "guarantee_type": "SEVERAL",
+        "net_of_taxes": true,
+        "interim_clawback": false,
+        "escrow_percentage": "0.1"
+      },
+      "carried_interest_recipient_fund_entity_id": "hp-carry"
+    }
+  ]
+}

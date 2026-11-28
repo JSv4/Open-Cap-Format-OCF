@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundEntityType.schema.json",
+  "title": "Enum - Fund Entity Type",
+  "description": "Enumeration of the roles a legal vehicle can play in a private fund structure:\n- MAIN_FUND: the primary pooled investment vehicle of a fund program (e.g. a Delaware limited partnership)\n- PARALLEL_FUND: a vehicle that invests side-by-side with the main fund, generally pro rata to commitments, for investors with particular tax, regulatory or currency needs\n- FEEDER_FUND: a vehicle that aggregates its investors' capital and invests it into another vehicle in the structure (typically a master or main fund)\n- MASTER_FUND: a vehicle that receives capital from one or more feeder funds and makes the investments\n- ALTERNATIVE_INVESTMENT_VEHICLE: a vehicle formed to make or hold particular investments outside the main fund for legal, tax or regulatory reasons (an AIV)\n- BLOCKER: an entity, usually taxed as a corporation, interposed to block particular income (e.g. ECI or UBTI) from flowing through to particular investors\n- CO_INVESTMENT_VEHICLE: a vehicle through which investors co-invest alongside the fund in a particular investment\n- SPECIAL_PURPOSE_VEHICLE: a single-asset vehicle syndicated to investors (e.g. a venture SPV)\n- CONTINUATION_FUND: a vehicle formed to acquire one or more assets from an existing fund in a GP-led secondary transaction\n- EMPLOYEE_FUND: a vehicle through which the sponsor's personnel invest (e.g. an executive, employee or GP commitment fund)\n- CARRY_VEHICLE: a vehicle that receives carried interest and allocates it among the sponsor's investment professionals\n- GENERAL_PARTNER: the general partner, managing member or equivalent controlling entity of a fund vehicle\n- MANAGEMENT_COMPANY: the investment manager or adviser that receives management fees\n- OTHER: any other vehicle",
+  "type": "string",
+  "enum": [
+    "MAIN_FUND",
+    "PARALLEL_FUND",
+    "FEEDER_FUND",
+    "MASTER_FUND",
+    "ALTERNATIVE_INVESTMENT_VEHICLE",
+    "BLOCKER",
+    "CO_INVESTMENT_VEHICLE",
+    "SPECIAL_PURPOSE_VEHICLE",
+    "CONTINUATION_FUND",
+    "EMPLOYEE_FUND",
+    "CARRY_VEHICLE",
+    "GENERAL_PARTNER",
+    "MANAGEMENT_COMPANY",
+    "OTHER"
+  ],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/enums/FundEntityType.schema.json"
+}

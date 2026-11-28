@@ -38,6 +38,79 @@
     "comments": [
       "Funding round led by Firm Y."
     ]
+  },
+  {
+    "object_type": "FINANCING",
+    "id": "close-nw-1",
+    "name": "Initial Closing",
+    "date": "2023-03-15",
+    "issuance_ids": [
+      "iss-nw-lakeshore",
+      "iss-nw-bayview",
+      "iss-nw-meridian",
+      "iss-nw-gp",
+      "iss-nwf-priya",
+      "iss-nwf-marcus",
+      "iss-nwf-gp"
+    ]
+  },
+  {
+    "object_type": "FINANCING",
+    "id": "close-nw-2",
+    "name": "Second Closing",
+    "date": "2023-09-15",
+    "issuance_ids": [
+      "iss-nw-granite"
+    ]
+  },
+  {
+    "object_type": "FINANCING",
+    "id": "close-nws-1",
+    "name": "Falcon SPV Closing",
+    "date": "2024-05-01",
+    "issuance_ids": [
+      "iss-nws-meridian",
+      "iss-nws-lakeshore",
+      "iss-nws-mm"
+    ]
+  },
+  {
+    "object_type": "FINANCING",
+    "id": "close-hp-1",
+    "name": "Initial Closing",
+    "date": "2021-02-01",
+    "issuance_ids": [
+      "iss-hp-summit",
+      "iss-hp-ironwood",
+      "iss-hp-cayman",
+      "iss-hp-gp",
+      "iss-hp-iv-slp",
+      "iss-hpc-kestrel",
+      "iss-hpc-aurora",
+      "iss-hpl-rheinland",
+      "iss-hpl-slp"
+    ]
+  },
+  {
+    "object_type": "FINANCING",
+    "id": "close-hpx-1",
+    "name": "Atlas Co-Investment Closing",
+    "date": "2021-03-15",
+    "issuance_ids": [
+      "iss-hpx-ironwood",
+      "iss-hpx-summit"
+    ]
+  },
+  {
+    "object_type": "FINANCING",
+    "id": "close-hp-2",
+    "name": "Final Closing",
+    "date": "2021-08-02",
+    "issuance_ids": [
+      "iss-hp-harmon",
+      "iss-hp-crestline",
+      "iss-hpl-calder"
+    ]
   }
 ]
 ```

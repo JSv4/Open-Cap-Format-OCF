@@ -1,0 +1,81 @@
+{
+  "file_type": "OCF_FUND_DISTRIBUTION_WATERFALLS_FILE",
+  "items": [
+    {
+      "object_type": "FUND_DISTRIBUTION_WATERFALL",
+      "id": "wf-nw-ii",
+      "name": "Fund II Waterfall",
+      "waterfall_type": "WHOLE_FUND",
+      "tiers": [
+        {
+          "type": "RETURN_OF_CAPITAL",
+          "basis": "ALL_CONTRIBUTED_CAPITAL",
+          "includes_fees_and_expenses": true
+        },
+        {
+          "type": "CARRIED_INTEREST_SPLIT",
+          "carried_interest_percentage": "0.2",
+          "ceiling": {
+            "metric": "MULTIPLE_OF_CONTRIBUTED_CAPITAL",
+            "value": "3"
+          },
+          "description": "80% to the Limited Partner and 20% to the General Partner until the Limited Partner has received distributions equal to three times its Capital Contributions"
+        },
+        {
+          "type": "CARRIED_INTEREST_SPLIT",
+          "carried_interest_percentage": "0.25",
+          "description": "Thereafter, 75% to the Limited Partner and 25% to the General Partner"
+        }
+      ],
+      "clawback": {
+        "applies": true,
+        "guarantee_type": "SEVERAL",
+        "net_of_taxes": true,
+        "interim_clawback": false
+      },
+      "carried_interest_recipient_fund_entity_id": "nw-gp"
+    },
+    {
+      "object_type": "FUND_DISTRIBUTION_WATERFALL",
+      "id": "wf-nw-founders",
+      "name": "Founders Fund II Waterfall",
+      "waterfall_type": "WHOLE_FUND",
+      "tiers": [
+        {
+          "type": "RETURN_OF_CAPITAL",
+          "basis": "ALL_CONTRIBUTED_CAPITAL",
+          "includes_fees_and_expenses": true
+        },
+        {
+          "type": "CARRIED_INTEREST_SPLIT",
+          "carried_interest_percentage": "0.1"
+        }
+      ],
+      "clawback": {
+        "applies": true,
+        "guarantee_type": "SEVERAL",
+        "net_of_taxes": true,
+        "interim_clawback": false
+      },
+      "carried_interest_recipient_fund_entity_id": "nw-gp"
+    },
+    {
+      "object_type": "FUND_DISTRIBUTION_WATERFALL",
+      "id": "wf-nw-spv",
+      "name": "Falcon SPV Waterfall",
+      "waterfall_type": "DEAL_BY_DEAL",
+      "tiers": [
+        {
+          "type": "RETURN_OF_CAPITAL",
+          "basis": "REALIZED_INVESTMENT_CAPITAL",
+          "includes_fees_and_expenses": true
+        },
+        {
+          "type": "CARRIED_INTEREST_SPLIT",
+          "carried_interest_percentage": "0.2"
+        }
+      ],
+      "carried_interest_recipient_fund_entity_id": "nw-gp"
+    }
+  ]
+}

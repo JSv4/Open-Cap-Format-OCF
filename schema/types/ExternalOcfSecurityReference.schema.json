@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/ExternalOcfSecurityReference.schema.json",
+  "title": "Type - External OCF Security Reference",
+  "description": "Type representation of a pointer to securities recorded in another OCF package, e.g. a portfolio company's cap table in which a fund vehicle is a stakeholder",
+  "type": "object",
+  "properties": {
+    "issuer_id": {
+      "description": "Identifier of the Issuer object in the referenced OCF package",
+      "type": "string"
+    },
+    "stakeholder_id": {
+      "description": "Identifier of the Stakeholder in the referenced OCF package that represents the holder",
+      "type": "string"
+    },
+    "security_ids": {
+      "title": "External OCF Security Reference - Security ID Array",
+      "description": "Identifiers of the securities held, as recorded in the referenced OCF package",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "manifest_uri": {
+      "description": "Optional URI or path of the referenced OCF manifest file",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "required": ["issuer_id", "stakeholder_id"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/types/ExternalOcfSecurityReference.schema.json"
+}

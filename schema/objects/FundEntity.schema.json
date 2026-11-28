@@ -1,0 +1,103 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/objects/FundEntity.schema.json",
+  "title": "Object - Fund Entity",
+  "description": "Object describing a legal vehicle in a private fund structure (e.g. a main fund, parallel fund, feeder, AIV, blocker, general partner or management company) and its relationships to the other vehicles in the structure",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/Object.schema.json"
+    }
+  ],
+  "properties": {
+    "object_type": {
+      "const": "FUND_ENTITY"
+    },
+    "legal_name": {
+      "description": "Legal name of the vehicle",
+      "type": "string"
+    },
+    "short_name": {
+      "description": "Short or marketing name of the vehicle",
+      "type": "string"
+    },
+    "entity_type": {
+      "description": "Role of the vehicle in the fund structure",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundEntityType.schema.json"
+    },
+    "legal_form": {
+      "description": "Broad legal form of the vehicle",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundLegalFormType.schema.json"
+    },
+    "legal_form_text": {
+      "description": "Jurisdiction-specific legal form (e.g. Cayman Islands exempted limited partnership)",
+      "type": "string"
+    },
+    "formation_date": {
+      "description": "Date of formation",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Date.schema.json"
+    },
+    "country_of_formation": {
+      "description": "The country where the vehicle was legally formed (ISO 3166-1 alpha-2)",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/CountryCode.schema.json"
+    },
+    "country_subdivision_of_formation": {
+      "description": "The state, province, or subdivision where the vehicle was legally formed",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/CountrySubdivisionCode.schema.json"
+    },
+    "tax_classification": {
+      "description": "Income tax classification of the vehicle",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundTaxClassificationType.schema.json"
+    },
+    "tax_ids": {
+      "title": "Fund Entity - Tax ID Array",
+      "description": "The tax ids for this vehicle",
+      "type": "array",
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/TaxID.schema.json"
+      }
+    },
+    "address": {
+      "description": "Registered or principal office address of the vehicle",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Address.schema.json"
+    },
+    "base_currency": {
+      "description": "Base (functional and reporting) currency of the vehicle",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/CurrencyCode.schema.json"
+    },
+    "relationships": {
+      "title": "Fund Entity - Relationship Array",
+      "description": "Relationships from this vehicle to other vehicles in the structure",
+      "type": "array",
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundEntityRelationship.schema.json"
+      }
+    },
+    "stakeholder_id": {
+      "description": "Identifier of the Stakeholder object that represents this vehicle when it holds interests in another vehicle of the structure (e.g. a feeder fund's interest in its master fund, or the general partner's interest)",
+      "type": "string"
+    },
+    "fund_terms": {
+      "description": "Fundraising and lifecycle terms, for investing vehicles",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundTerms.schema.json"
+    },
+    "regulatory_exemptions": {
+      "title": "Fund Entity - Regulatory Exemption Array",
+      "description": "Securities, investment company and adviser law exemptions the vehicle relies on (e.g. US Investment Company Act section 3(c)(7))",
+      "type": "array",
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/SecurityExemption.schema.json"
+      }
+    },
+    "id": {},
+    "comments": {}
+  },
+  "additionalProperties": false,
+  "required": [
+    "legal_name",
+    "entity_type",
+    "legal_form",
+    "country_of_formation"
+  ],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/objects/FundEntity.schema.json"
+}

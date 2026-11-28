@@ -1,0 +1,63 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/objects/FundDistributionWaterfall.schema.json",
+  "title": "Object - Fund Distribution Waterfall",
+  "description": "Object describing how distributable proceeds attributable to an investor interest are divided between the investor and the general partner (or carry vehicle). Tiers are applied in array order",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/Object.schema.json"
+    }
+  ],
+  "properties": {
+    "object_type": {
+      "const": "FUND_DISTRIBUTION_WATERFALL"
+    },
+    "name": {
+      "description": "Name of the waterfall (e.g. Main Fund Waterfall)",
+      "type": "string"
+    },
+    "waterfall_type": {
+      "description": "Whole-fund (European) or deal-by-deal (American) waterfall",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundWaterfallType.schema.json"
+    },
+    "tiers": {
+      "title": "Fund Distribution Waterfall - Tier Array",
+      "description": "Tiers of the waterfall, applied in order",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/waterfall_tiers/ReturnOfCapitalTier.schema.json"
+          },
+          {
+            "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/waterfall_tiers/PreferredReturnTier.schema.json"
+          },
+          {
+            "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/waterfall_tiers/CatchUpTier.schema.json"
+          },
+          {
+            "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/waterfall_tiers/CarriedInterestSplitTier.schema.json"
+          },
+          {
+            "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/waterfall_tiers/CustomWaterfallTier.schema.json"
+          }
+        ]
+      }
+    },
+    "clawback": {
+      "description": "General partner clawback terms",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundClawbackTerms.schema.json"
+    },
+    "carried_interest_recipient_fund_entity_id": {
+      "description": "Identifier of the FundEntity (general partner or carry vehicle) that receives catch-up and carried interest distributions",
+      "type": "string"
+    },
+    "id": {},
+    "comments": {}
+  },
+  "additionalProperties": false,
+  "required": ["name", "waterfall_type", "tiers"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/objects/FundDistributionWaterfall.schema.json"
+}

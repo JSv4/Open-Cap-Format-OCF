@@ -1,1 +1,3 @@
 docs/schema_markdown/** linguist-generated=true
+# Fund sample packages record MD5 checksums of their files; keep LF endings on every platform
+samples/funds/** text eol=lf

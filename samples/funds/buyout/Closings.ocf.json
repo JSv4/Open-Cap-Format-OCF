@@ -1,0 +1,36 @@
+{
+  "file_type": "OCF_FINANCINGS_FILE",
+  "items": [
+    {
+      "object_type": "FINANCING",
+      "id": "close-hp-1",
+      "name": "Initial Closing",
+      "date": "2021-02-01",
+      "issuance_ids": [
+        "iss-hp-summit",
+        "iss-hp-ironwood",
+        "iss-hp-cayman",
+        "iss-hp-gp",
+        "iss-hp-iv-slp",
+        "iss-hpc-kestrel",
+        "iss-hpc-aurora",
+        "iss-hpl-rheinland",
+        "iss-hpl-slp"
+      ]
+    },
+    {
+      "object_type": "FINANCING",
+      "id": "close-hpx-1",
+      "name": "Atlas Co-Investment Closing",
+      "date": "2021-03-15",
+      "issuance_ids": ["iss-hpx-ironwood", "iss-hpx-summit"]
+    },
+    {
+      "object_type": "FINANCING",
+      "id": "close-hp-2",
+      "name": "Final Closing",
+      "date": "2021-08-02",
+      "issuance_ids": ["iss-hp-harmon", "iss-hp-crestline", "iss-hpl-calder"]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "ocf_version": "1.1.1-alpha+main",
+  "file_type": "OCF_FUND_MANIFEST_FILE",
+  "name": "Northwind Ventures Fund II",
+  "sponsor_name": "Northwind Ventures",
+  "as_of": "2026-06-30",
+  "generated_at": "2026-07-15T09:00:00-04:00",
+  "comments": [
+    "Sample venture capital fund program: main fund, founders' parallel fund, single-deal SPV, GP carry points with vesting, a subsequent closing with equalization, a secondary transfer and a full realization under a tiered-carry waterfall."
+  ],
+  "fund_entities_files": [
+    {
+      "filepath": "./FundEntities.ocf.json",
+      "md5": "cf99fe6c61a5408278241be7ec6d3b0a"
+    }
+  ],
+  "fund_interest_classes_files": [
+    {
+      "filepath": "./FundInterestClasses.ocf.json",
+      "md5": "298e9af04ce9b6a14390cfe34a1bb8de"
+    }
+  ],
+  "fund_distribution_waterfalls_files": [
+    {
+      "filepath": "./FundDistributionWaterfalls.ocf.json",
+      "md5": "e142213f2d2e685132c4d057aa2fec3b"
+    }
+  ],
+  "stakeholders_files": [
+    {
+      "filepath": "./Stakeholders.ocf.json",
+      "md5": "2dff3cf1a81bcb625c5810923f82de8e"
+    }
+  ],
+  "vesting_terms_files": [
+    {
+      "filepath": "./VestingTerms.ocf.json",
+      "md5": "744fda0225a5e0a048c7588f68afd60d"
+    }
+  ],
+  "financings_files": [
+    {
+      "filepath": "./Closings.ocf.json",
+      "md5": "95f7162b8c3bc4275afe7a97b0f338f7"
+    }
+  ],
+  "fund_side_letters_files": [
+    {
+      "filepath": "./FundSideLetters.ocf.json",
+      "md5": "baeb4b27f89a2e0cbef2377c792122a5"
+    }
+  ],
+  "fund_portfolio_investments_files": [
+    {
+      "filepath": "./FundPortfolioInvestments.ocf.json",
+      "md5": "3cb41d6701de09ab78a3d1b2287c799a"
+    }
+  ],
+  "fund_transactions_files": [
+    {
+      "filepath": "./FundTransactions.ocf.json",
+      "md5": "54456178feb44c64834bc860bd36fecc"
+    }
+  ]
+}

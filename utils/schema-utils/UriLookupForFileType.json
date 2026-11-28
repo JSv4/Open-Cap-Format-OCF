@@ -7,5 +7,12 @@
   "OCF_TRANSACTIONS_FILE": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/files/TransactionsFile.schema.json",
   "OCF_VALUATIONS_FILE": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/files/ValuationsFile.schema.json",
   "OCF_VESTING_TERMS_FILE": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/files/VestingTermsFile.schema.json",
-  "OCF_FINANCINGS_FILE": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/files/FinancingsFile.schema.json"
+  "OCF_FINANCINGS_FILE": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/files/FinancingsFile.schema.json",
+  "OCF_FUND_MANIFEST_FILE": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/files/FundManifestFile.schema.json",
+  "OCF_FUND_ENTITIES_FILE": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/files/FundEntitiesFile.schema.json",
+  "OCF_FUND_INTEREST_CLASSES_FILE": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/files/FundInterestClassesFile.schema.json",
+  "OCF_FUND_DISTRIBUTION_WATERFALLS_FILE": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/files/FundDistributionWaterfallsFile.schema.json",
+  "OCF_FUND_SIDE_LETTERS_FILE": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/files/FundSideLettersFile.schema.json",
+  "OCF_FUND_PORTFOLIO_INVESTMENTS_FILE": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/files/FundPortfolioInvestmentsFile.schema.json",
+  "OCF_FUND_TRANSACTIONS_FILE": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/files/FundTransactionsFile.schema.json"
 }

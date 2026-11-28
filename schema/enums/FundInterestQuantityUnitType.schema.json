@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundInterestQuantityUnitType.schema.json",
+  "title": "Enum - Fund Interest Quantity Unit Type",
+  "description": "Enumeration of how the optional `quantity` of a fund interest is denominated: UNITS (LLC or unit trust units), SHARES (shares of a corporate fund) or POINTS (carried interest points out of the class's `authorized_quantity`)",
+  "type": "string",
+  "enum": ["UNITS", "SHARES", "POINTS"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/enums/FundInterestQuantityUnitType.schema.json"
+}

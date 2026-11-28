@@ -28,6 +28,8 @@ themselves and our example ocf object instances:
 
 -   To validate schemas in the repo, run `npm run schema:validate-ocf-file-schemas`
 -   To validate examples in the repo, run `npm run schema:validate-example-ocf-files`
+-   To run the unit and integration tests (including the fund cap table, waterfall and integrity
+    checks in `utils/fund-tools`), run `npm test`
 
 If you want to use the validator for your own files, you can run the following command from the repo
 root:

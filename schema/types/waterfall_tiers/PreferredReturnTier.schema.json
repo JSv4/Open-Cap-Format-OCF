@@ -1,0 +1,37 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/waterfall_tiers/PreferredReturnTier.schema.json",
+  "title": "Waterfall Tier - Preferred Return",
+  "description": "Distributions are made 100% to the investor until it has received a return at `rate` on its unreturned contributed capital, from the date of each contribution to the date of distribution",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/types/waterfall_tiers/WaterfallTier.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "PREFERRED_RETURN"
+    },
+    "description": {},
+    "rate": {
+      "description": "Annual preferred return (hurdle) rate (e.g. 0.08 for 8%)",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Percentage.schema.json"
+    },
+    "compounding_type": {
+      "description": "Whether the preferred return compounds",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/CompoundingType.schema.json"
+    },
+    "compounding_period": {
+      "description": "Compounding period, measured from the date of each contribution. Required when `compounding_type` is COMPOUNDING",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/AccrualPeriodType.schema.json"
+    },
+    "day_count_convention": {
+      "description": "Day count convention for partial periods",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/DayCountType.schema.json"
+    }
+  },
+  "additionalProperties": false,
+  "required": ["type", "rate", "compounding_type"],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/types/waterfall_tiers/PreferredReturnTier.schema.json"
+}

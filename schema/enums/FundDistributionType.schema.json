@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundDistributionType.schema.json",
+  "title": "Enum - Fund Distribution Type",
+  "description": "Enumeration of the character of a distribution component, as received by the holder:\n- RETURN_OF_CAPITAL: return of contributed capital\n- PREFERRED_RETURN: preferred return (hurdle) on contributed capital\n- CATCH_UP: the general partner's catch-up\n- CARRIED_INTEREST: carried interest\n- RESIDUAL_PROFIT: an investor's share of profits after the preferred return (its share of catch-up and carried interest split tiers)\n- EQUALIZATION: return to earlier investors of capital contributed by subsequent-closing investors as equalization (ordinarily recallable)\n- LATE_CLOSING_INTEREST: payment to earlier investors of late-closing interest paid by subsequent-closing investors\n- TAX_DISTRIBUTION: a tax distribution, typically to the general partner on allocated carried interest income\n- OTHER: any other distribution",
+  "type": "string",
+  "enum": [
+    "RETURN_OF_CAPITAL",
+    "PREFERRED_RETURN",
+    "CATCH_UP",
+    "CARRIED_INTEREST",
+    "RESIDUAL_PROFIT",
+    "EQUALIZATION",
+    "LATE_CLOSING_INTEREST",
+    "TAX_DISTRIBUTION",
+    "OTHER"
+  ],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/enums/FundDistributionType.schema.json"
+}

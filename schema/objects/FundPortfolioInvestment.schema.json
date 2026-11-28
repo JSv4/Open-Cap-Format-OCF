@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/objects/FundPortfolioInvestment.schema.json",
+  "title": "Object - Fund Portfolio Investment",
+  "description": "Object describing a portfolio investment made by one or more fund vehicles, linking the fund structure to the portfolio company's own OCF cap table",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/primitives/objects/Object.schema.json"
+    }
+  ],
+  "properties": {
+    "object_type": {
+      "const": "FUND_PORTFOLIO_INVESTMENT"
+    },
+    "name": {
+      "description": "Name of the investment (e.g. a project name)",
+      "type": "string"
+    },
+    "portfolio_company_legal_name": {
+      "description": "Legal name of the portfolio company",
+      "type": "string"
+    },
+    "initial_investment_date": {
+      "description": "Date of the initial investment",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/Date.schema.json"
+    },
+    "participations": {
+      "title": "Fund Portfolio Investment - Participation Array",
+      "description": "Vehicles participating in the investment and their cost",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/FundPortfolioParticipation.schema.json"
+      }
+    },
+    "ocf_reference": {
+      "description": "Securities held, as recorded in the portfolio company's OCF package",
+      "$ref": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/types/ExternalOcfSecurityReference.schema.json"
+    },
+    "id": {},
+    "comments": {}
+  },
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "portfolio_company_legal_name",
+    "initial_investment_date",
+    "participations"
+  ],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/objects/FundPortfolioInvestment.schema.json"
+}

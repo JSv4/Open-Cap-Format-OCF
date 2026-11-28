@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundDefaultRemedyType.schema.json",
+  "title": "Enum - Fund Default Remedy Type",
+  "description": "Enumeration of the remedies a general partner may impose on a defaulting investor",
+  "type": "string",
+  "enum": [
+    "FORFEITURE_OF_CAPITAL_ACCOUNT",
+    "FORCED_SALE_OF_INTEREST",
+    "COMMITMENT_REDUCTION",
+    "SUSPENSION_OF_DISTRIBUTIONS",
+    "LOSS_OF_VOTING_RIGHTS",
+    "DEFAULT_INTEREST",
+    "LEGAL_ACTION",
+    "OTHER"
+  ],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/enums/FundDefaultRemedyType.schema.json"
+}

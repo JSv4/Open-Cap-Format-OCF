@@ -1,0 +1,34 @@
+{
+  "file_type": "OCF_FINANCINGS_FILE",
+  "items": [
+    {
+      "object_type": "FINANCING",
+      "id": "close-nw-1",
+      "name": "Initial Closing",
+      "date": "2023-03-15",
+      "issuance_ids": [
+        "iss-nw-lakeshore",
+        "iss-nw-bayview",
+        "iss-nw-meridian",
+        "iss-nw-gp",
+        "iss-nwf-priya",
+        "iss-nwf-marcus",
+        "iss-nwf-gp"
+      ]
+    },
+    {
+      "object_type": "FINANCING",
+      "id": "close-nw-2",
+      "name": "Second Closing",
+      "date": "2023-09-15",
+      "issuance_ids": ["iss-nw-granite"]
+    },
+    {
+      "object_type": "FINANCING",
+      "id": "close-nws-1",
+      "name": "Falcon SPV Closing",
+      "date": "2024-05-01",
+      "issuance_ids": ["iss-nws-meridian", "iss-nws-lakeshore", "iss-nws-mm"]
+    }
+  ]
+}

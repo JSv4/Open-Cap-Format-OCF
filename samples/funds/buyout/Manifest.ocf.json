@@ -1,0 +1,65 @@
+{
+  "ocf_version": "1.1.1-alpha+main",
+  "file_type": "OCF_FUND_MANIFEST_FILE",
+  "name": "Harbor Point Capital Partners IV",
+  "sponsor_name": "Harbor Point Capital",
+  "as_of": "2026-03-31",
+  "generated_at": "2026-04-20T17:30:00Z",
+  "comments": [
+    "Sample buyout fund program: Delaware main fund, Luxembourg EUR parallel fund, Cayman feeder with a blocker, deal co-investment vehicle, layered general partners, a carry vehicle with vesting points, subscription-line repayment, an investor default, and a realization under an 8% compounding hurdle with full catch-up."
+  ],
+  "fund_entities_files": [
+    {
+      "filepath": "./FundEntities.ocf.json",
+      "md5": "38add148774c4365fb3291fc7d6b839a"
+    }
+  ],
+  "fund_interest_classes_files": [
+    {
+      "filepath": "./FundInterestClasses.ocf.json",
+      "md5": "1330660e3d14bf045af0596e2480212c"
+    }
+  ],
+  "fund_distribution_waterfalls_files": [
+    {
+      "filepath": "./FundDistributionWaterfalls.ocf.json",
+      "md5": "c9c86fb77b570f94e79f76545140b305"
+    }
+  ],
+  "stakeholders_files": [
+    {
+      "filepath": "./Stakeholders.ocf.json",
+      "md5": "ef6048b23ea63aa36803f917085bc2e5"
+    }
+  ],
+  "vesting_terms_files": [
+    {
+      "filepath": "./VestingTerms.ocf.json",
+      "md5": "adcd5b76b3105e7d6872c1c15406ae3c"
+    }
+  ],
+  "financings_files": [
+    {
+      "filepath": "./Closings.ocf.json",
+      "md5": "a13e977b3e6600312129380c038c7eff"
+    }
+  ],
+  "fund_side_letters_files": [
+    {
+      "filepath": "./FundSideLetters.ocf.json",
+      "md5": "e628011a0f1bf60e2ad4709795dd35b2"
+    }
+  ],
+  "fund_portfolio_investments_files": [
+    {
+      "filepath": "./FundPortfolioInvestments.ocf.json",
+      "md5": "0a1e5ab1afb26c08b3b0e4fdf4b8c9e9"
+    }
+  ],
+  "fund_transactions_files": [
+    {
+      "filepath": "./FundTransactions.ocf.json",
+      "md5": "04f8d6e39268aed2a75c8dc9fbeaaab4"
+    }
+  ]
+}

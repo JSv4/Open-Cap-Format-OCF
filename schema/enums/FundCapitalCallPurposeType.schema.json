@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/main/schema/enums/FundCapitalCallPurposeType.schema.json",
+  "title": "Enum - Fund Capital Call Purpose Type",
+  "description": "Enumeration of the purposes for which capital is called:\n- INVESTMENT: funding a portfolio investment\n- MANAGEMENT_FEE: paying the management fee\n- FUND_EXPENSES: paying partnership or fund expenses\n- ORGANIZATIONAL_EXPENSES: paying organizational and offering expenses\n- BRIDGE_FACILITY_REPAYMENT: repaying borrowings under a subscription or bridge facility\n- EQUALIZATION: a subsequent-closing investor's share of capital previously called from earlier investors\n- LATE_CLOSING_INTEREST: the interest-like charge paid by a subsequent-closing investor, ordinarily outside its commitment\n- OTHER: any other purpose",
+  "type": "string",
+  "enum": [
+    "INVESTMENT",
+    "MANAGEMENT_FEE",
+    "FUND_EXPENSES",
+    "ORGANIZATIONAL_EXPENSES",
+    "BRIDGE_FACILITY_REPAYMENT",
+    "EQUALIZATION",
+    "LATE_CLOSING_INTEREST",
+    "OTHER"
+  ],
+  "$comment": "Copyright © 2026 Open Cap Table Coalition (https://opencaptablecoalition.com) / Original File: https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/tree/main/schema/enums/FundCapitalCallPurposeType.schema.json"
+}

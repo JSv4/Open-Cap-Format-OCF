@@ -1,0 +1,1925 @@
+{
+  "file_type": "OCF_FUND_TRANSACTIONS_FILE",
+  "items": [
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-nw-lakeshore",
+      "security_id": "sec-nw-lakeshore",
+      "custom_id": "LP-001",
+      "date": "2023-03-15",
+      "stakeholder_id": "sh-lakeshore",
+      "fund_interest_class_id": "cls-nw-ii-lp",
+      "commitment_amount": {
+        "amount": "40000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "ENDOWMENT",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR", "QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": true,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-nw-bayview",
+      "security_id": "sec-nw-bayview",
+      "custom_id": "LP-002",
+      "date": "2023-03-15",
+      "stakeholder_id": "sh-bayview",
+      "fund_interest_class_id": "cls-nw-ii-lp",
+      "commitment_amount": {
+        "amount": "30000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "PUBLIC_PENSION",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR", "QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": true,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-nw-meridian",
+      "security_id": "sec-nw-meridian",
+      "custom_id": "LP-003",
+      "date": "2023-03-15",
+      "stakeholder_id": "sh-meridian",
+      "fund_interest_class_id": "cls-nw-ii-lp",
+      "commitment_amount": {
+        "amount": "28000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "FAMILY_OFFICE",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR", "QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": false,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-nw-gp",
+      "security_id": "sec-nw-ii-gp",
+      "custom_id": "GP-1",
+      "date": "2023-03-15",
+      "stakeholder_id": "sh-nw-gp",
+      "fund_interest_class_id": "cls-nw-ii-gp",
+      "commitment_amount": {
+        "amount": "2000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "SPONSOR",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR", "QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": false,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-nwf-priya",
+      "security_id": "sec-nwf-priya",
+      "custom_id": "FLP-001",
+      "date": "2023-03-15",
+      "stakeholder_id": "sh-priya",
+      "fund_interest_class_id": "cls-nw-founders-lp",
+      "commitment_amount": {
+        "amount": "1000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "HIGH_NET_WORTH_INDIVIDUAL",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": false,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-nwf-marcus",
+      "security_id": "sec-nwf-marcus",
+      "custom_id": "FLP-002",
+      "date": "2023-03-15",
+      "stakeholder_id": "sh-marcus",
+      "fund_interest_class_id": "cls-nw-founders-lp",
+      "commitment_amount": {
+        "amount": "500000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "HIGH_NET_WORTH_INDIVIDUAL",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": false,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-nwf-gp",
+      "security_id": "sec-nwf-gp",
+      "custom_id": "FGP-1",
+      "date": "2023-03-15",
+      "stakeholder_id": "sh-nw-gp",
+      "fund_interest_class_id": "cls-nw-founders-gp",
+      "commitment_amount": {
+        "amount": "0.00",
+        "currency": "USD"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ],
+      "comments": [
+        "Nominal general partner interest; receives carried interest."
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-nw-carry-alice",
+      "security_id": "sec-nw-carry-alice",
+      "custom_id": "CP-ALICE",
+      "date": "2023-03-15",
+      "stakeholder_id": "sh-alice",
+      "fund_interest_class_id": "cls-nw-gp-carry",
+      "commitment_amount": {
+        "amount": "0.00",
+        "currency": "USD"
+      },
+      "quantity": "60",
+      "investor_profile": {
+        "investor_type": "SPONSOR",
+        "regulatory_statuses": ["KNOWLEDGEABLE_EMPLOYEE"]
+      },
+      "vesting_terms_id": "vt-nw-carry",
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_VESTING_START",
+      "id": "vs-nw-carry-alice",
+      "date": "2023-03-15",
+      "security_id": "sec-nw-carry-alice",
+      "vesting_condition_id": "vesting-start"
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-nw-carry-ben",
+      "security_id": "sec-nw-carry-ben",
+      "custom_id": "CP-BEN",
+      "date": "2023-03-15",
+      "stakeholder_id": "sh-ben",
+      "fund_interest_class_id": "cls-nw-gp-carry",
+      "commitment_amount": {
+        "amount": "0.00",
+        "currency": "USD"
+      },
+      "quantity": "40",
+      "investor_profile": {
+        "investor_type": "SPONSOR",
+        "regulatory_statuses": ["KNOWLEDGEABLE_EMPLOYEE"]
+      },
+      "vesting_terms_id": "vt-nw-carry",
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_VESTING_START",
+      "id": "vs-nw-carry-ben",
+      "date": "2023-03-15",
+      "security_id": "sec-nw-carry-ben",
+      "vesting_condition_id": "vesting-start"
+    },
+    {
+      "object_type": "TX_FUND_CAPITAL_CALL",
+      "id": "call-nw-ii-1",
+      "date": "2023-03-20",
+      "fund_entity_id": "nw-fund-ii",
+      "call_number": 1,
+      "due_date": "2023-04-03",
+      "amount": {
+        "amount": "11087500.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "10000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "500000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "587500.00",
+            "currency": "USD"
+          }
+        }
+      ],
+      "fund_interest_class_ids": ["cls-nw-ii-lp", "cls-nw-ii-gp"]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-nw-lakeshore-1",
+      "date": "2023-04-03",
+      "security_id": "sec-nw-lakeshore",
+      "capital_call_id": "call-nw-ii-1",
+      "amount": {
+        "amount": "4425000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "4000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "200000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "225000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-nw-bayview-1",
+      "date": "2023-04-03",
+      "security_id": "sec-nw-bayview",
+      "capital_call_id": "call-nw-ii-1",
+      "amount": {
+        "amount": "3337500.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "3000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "150000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "187500.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-nw-meridian-1",
+      "date": "2023-04-03",
+      "security_id": "sec-nw-meridian",
+      "capital_call_id": "call-nw-ii-1",
+      "amount": {
+        "amount": "3115000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "2800000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "140000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "175000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-nw-gp-1",
+      "date": "2023-04-03",
+      "security_id": "sec-nw-ii-gp",
+      "capital_call_id": "call-nw-ii-1",
+      "amount": {
+        "amount": "210000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "200000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "purpose": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "10000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_CAPITAL_CALL",
+      "id": "call-nwf-1",
+      "date": "2023-03-20",
+      "fund_entity_id": "nw-founders-ii",
+      "call_number": 1,
+      "due_date": "2023-04-03",
+      "amount": {
+        "amount": "153750.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "150000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "3750.00",
+            "currency": "USD"
+          }
+        }
+      ],
+      "fund_interest_class_ids": ["cls-nw-founders-lp"]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-nwf-priya-1",
+      "date": "2023-04-03",
+      "security_id": "sec-nwf-priya",
+      "capital_call_id": "call-nwf-1",
+      "amount": {
+        "amount": "102500.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "100000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "2500.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-nwf-marcus-1",
+      "date": "2023-04-03",
+      "security_id": "sec-nwf-marcus",
+      "capital_call_id": "call-nwf-1",
+      "amount": {
+        "amount": "51250.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "50000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "1250.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-nw-granite",
+      "security_id": "sec-nw-granite",
+      "custom_id": "LP-005",
+      "date": "2023-09-15",
+      "stakeholder_id": "sh-granite",
+      "fund_interest_class_id": "cls-nw-ii-lp",
+      "commitment_amount": {
+        "amount": "25000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "CORPORATE_PENSION",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR", "QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": true,
+        "is_tax_exempt": true,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_CAPITAL_CALL",
+      "id": "call-nw-ii-2",
+      "date": "2023-09-15",
+      "fund_entity_id": "nw-fund-ii",
+      "call_number": 2,
+      "due_date": "2023-09-29",
+      "amount": {
+        "amount": "2494889.04",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "EQUALIZATION",
+          "amount": {
+            "amount": "2100000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "312500.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "LATE_CLOSING_INTEREST",
+          "amount": {
+            "amount": "82389.04",
+            "currency": "USD"
+          },
+          "outside_commitment": true
+        }
+      ],
+      "fund_interest_class_ids": ["cls-nw-ii-lp"]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-nw-granite-2",
+      "date": "2023-09-29",
+      "security_id": "sec-nw-granite",
+      "capital_call_id": "call-nw-ii-2",
+      "amount": {
+        "amount": "2494889.04",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "EQUALIZATION",
+          "amount": {
+            "amount": "2100000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "312500.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "purpose": "LATE_CLOSING_INTEREST",
+          "amount": {
+            "amount": "82389.04",
+            "currency": "USD"
+          },
+          "outside_commitment": true
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_DISTRIBUTION",
+      "id": "dist-nw-ii-1",
+      "date": "2023-10-06",
+      "fund_entity_id": "nw-fund-ii",
+      "distribution_number": 1,
+      "amount": {
+        "amount": "2182389.04",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "EQUALIZATION",
+          "amount": {
+            "amount": "2100000.00",
+            "currency": "USD"
+          },
+          "is_recallable": true
+        },
+        {
+          "distribution_type": "LATE_CLOSING_INTEREST",
+          "amount": {
+            "amount": "82389.04",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nw-lakeshore-1",
+      "date": "2023-10-06",
+      "security_id": "sec-nw-lakeshore",
+      "fund_distribution_id": "dist-nw-ii-1",
+      "amount": {
+        "amount": "872955.62",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "EQUALIZATION",
+          "amount": {
+            "amount": "840000.00",
+            "currency": "USD"
+          },
+          "is_recallable": true
+        },
+        {
+          "distribution_type": "LATE_CLOSING_INTEREST",
+          "amount": {
+            "amount": "32955.62",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nw-bayview-1",
+      "date": "2023-10-06",
+      "security_id": "sec-nw-bayview",
+      "fund_distribution_id": "dist-nw-ii-1",
+      "amount": {
+        "amount": "654716.71",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "EQUALIZATION",
+          "amount": {
+            "amount": "630000.00",
+            "currency": "USD"
+          },
+          "is_recallable": true
+        },
+        {
+          "distribution_type": "LATE_CLOSING_INTEREST",
+          "amount": {
+            "amount": "24716.71",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nw-meridian-1",
+      "date": "2023-10-06",
+      "security_id": "sec-nw-meridian",
+      "fund_distribution_id": "dist-nw-ii-1",
+      "amount": {
+        "amount": "611068.93",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "EQUALIZATION",
+          "amount": {
+            "amount": "588000.00",
+            "currency": "USD"
+          },
+          "is_recallable": true
+        },
+        {
+          "distribution_type": "LATE_CLOSING_INTEREST",
+          "amount": {
+            "amount": "23068.93",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nw-gp-1",
+      "date": "2023-10-06",
+      "security_id": "sec-nw-ii-gp",
+      "fund_distribution_id": "dist-nw-ii-1",
+      "amount": {
+        "amount": "43647.78",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "EQUALIZATION",
+          "amount": {
+            "amount": "42000.00",
+            "currency": "USD"
+          },
+          "is_recallable": true
+        },
+        {
+          "distribution_type": "LATE_CLOSING_INTEREST",
+          "amount": {
+            "amount": "1647.78",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nw-lakeshore-2023",
+      "date": "2023-12-31",
+      "security_id": "sec-nw-lakeshore",
+      "period_start_date": "2023-03-15",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-225000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "-160000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "UNREALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "640000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nw-bayview-2023",
+      "date": "2023-12-31",
+      "security_id": "sec-nw-bayview",
+      "period_start_date": "2023-03-15",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-187500.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "-120000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "UNREALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "480000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nw-meridian-2023",
+      "date": "2023-12-31",
+      "security_id": "sec-nw-meridian",
+      "period_start_date": "2023-03-15",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-175000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "-112000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "UNREALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "448000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nw-gp-2023",
+      "date": "2023-12-31",
+      "security_id": "sec-nw-ii-gp",
+      "period_start_date": "2023-03-15",
+      "components": [
+        {
+          "allocation_type": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "-8000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "UNREALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "32000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nw-granite-2023",
+      "date": "2023-12-31",
+      "security_id": "sec-nw-granite",
+      "period_start_date": "2023-03-15",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-312500.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "ORGANIZATIONAL_EXPENSES",
+          "amount": {
+            "amount": "-100000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "UNREALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "400000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nwf-priya-2023",
+      "date": "2023-12-31",
+      "security_id": "sec-nwf-priya",
+      "period_start_date": "2023-03-15",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-2500.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "UNREALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "20000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nwf-marcus-2023",
+      "date": "2023-12-31",
+      "security_id": "sec-nwf-marcus",
+      "period_start_date": "2023-03-15",
+      "components": [
+        {
+          "allocation_type": "MANAGEMENT_FEE",
+          "amount": {
+            "amount": "-1250.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "UNREALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "10000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-nws-meridian",
+      "security_id": "sec-nws-meridian",
+      "custom_id": "SPV-1",
+      "date": "2024-05-01",
+      "stakeholder_id": "sh-meridian",
+      "fund_interest_class_id": "cls-nw-spv-units",
+      "commitment_amount": {
+        "amount": "3000000.00",
+        "currency": "USD"
+      },
+      "quantity": "3000000",
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-nws-lakeshore",
+      "security_id": "sec-nws-lakeshore",
+      "custom_id": "SPV-2",
+      "date": "2024-05-01",
+      "stakeholder_id": "sh-lakeshore",
+      "fund_interest_class_id": "cls-nw-spv-units",
+      "commitment_amount": {
+        "amount": "2000000.00",
+        "currency": "USD"
+      },
+      "quantity": "2000000",
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-nws-mm",
+      "security_id": "sec-nws-mm",
+      "custom_id": "MM-1",
+      "date": "2024-05-01",
+      "stakeholder_id": "sh-nw-gp",
+      "fund_interest_class_id": "cls-nw-spv-mm",
+      "commitment_amount": {
+        "amount": "0.00",
+        "currency": "USD"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-nws-meridian-1",
+      "date": "2024-05-01",
+      "security_id": "sec-nws-meridian",
+      "amount": {
+        "amount": "3000000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "3000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_CONTRIBUTION",
+      "id": "con-nws-lakeshore-1",
+      "date": "2024-05-01",
+      "security_id": "sec-nws-lakeshore",
+      "amount": {
+        "amount": "2000000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "purpose": "INVESTMENT",
+          "amount": {
+            "amount": "2000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-nw-northbridge",
+      "security_id": "sec-nw-northbridge",
+      "custom_id": "LP-006",
+      "date": "2025-06-30",
+      "stakeholder_id": "sh-northbridge",
+      "fund_interest_class_id": "cls-nw-ii-lp",
+      "commitment_amount": {
+        "amount": "14000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "ASSET_MANAGER",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR", "QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": false,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ISSUANCE",
+      "id": "iss-nw-meridian-2",
+      "security_id": "sec-nw-meridian-2",
+      "custom_id": "LP-003A",
+      "date": "2025-06-30",
+      "stakeholder_id": "sh-meridian",
+      "fund_interest_class_id": "cls-nw-ii-lp",
+      "commitment_amount": {
+        "amount": "14000000.00",
+        "currency": "USD"
+      },
+      "investor_profile": {
+        "investor_type": "FAMILY_OFFICE",
+        "regulatory_statuses": ["ACCREDITED_INVESTOR", "QUALIFIED_PURCHASER"],
+        "is_benefit_plan_investor": false,
+        "is_tax_exempt": false,
+        "tax_jurisdiction": "US"
+      },
+      "security_law_exemptions": [
+        {
+          "description": "Rule 506(b) of Regulation D under the Securities Act of 1933",
+          "jurisdiction": "US"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_TRANSFER",
+      "id": "trf-nw-meridian",
+      "date": "2025-06-30",
+      "security_id": "sec-nw-meridian",
+      "commitment_amount": {
+        "amount": "14000000.00",
+        "currency": "USD"
+      },
+      "resulting_security_ids": ["sec-nw-northbridge"],
+      "balance_security_id": "sec-nw-meridian-2",
+      "purchase_price": {
+        "amount": "2600000.00",
+        "currency": "USD"
+      },
+      "general_partner_consent_date": "2025-06-15",
+      "consideration_text": "Secondary sale of 50% of the interest, with a pro rata share of contributed capital, distributions and capital account"
+    },
+    {
+      "object_type": "TX_FUND_DISTRIBUTION",
+      "id": "dist-nw-ii-2",
+      "date": "2026-04-15",
+      "fund_entity_id": "nw-fund-ii",
+      "distribution_number": 2,
+      "amount": {
+        "amount": "40000000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "11400000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "22949812.50",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "5650187.50",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nw-lakeshore-2",
+      "date": "2026-04-15",
+      "security_id": "sec-nw-lakeshore",
+      "fund_distribution_id": "dist-nw-ii-2",
+      "amount": {
+        "amount": "10944375.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "3585000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "7359375.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nw-bayview-2",
+      "date": "2026-04-15",
+      "security_id": "sec-nw-bayview",
+      "fund_distribution_id": "dist-nw-ii-2",
+      "amount": {
+        "amount": "8215312.50",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "2707500.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "5507812.50",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nw-meridian-2-2",
+      "date": "2026-04-15",
+      "security_id": "sec-nw-meridian-2",
+      "fund_distribution_id": "dist-nw-ii-2",
+      "amount": {
+        "amount": "3833812.50",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "1263500.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "2570312.50",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nw-northbridge-2",
+      "date": "2026-04-15",
+      "security_id": "sec-nw-northbridge",
+      "fund_distribution_id": "dist-nw-ii-2",
+      "amount": {
+        "amount": "3833812.50",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "1263500.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "2570312.50",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nw-granite-2",
+      "date": "2026-04-15",
+      "security_id": "sec-nw-granite",
+      "fund_distribution_id": "dist-nw-ii-2",
+      "amount": {
+        "amount": "6882500.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "2412500.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "4470000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nw-gp-2",
+      "date": "2026-04-15",
+      "security_id": "sec-nw-ii-gp",
+      "fund_distribution_id": "dist-nw-ii-2",
+      "amount": {
+        "amount": "6290187.50",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "168000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "472000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "1855625.00",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-nw-lakeshore",
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "1384687.50",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-nw-bayview",
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "646187.50",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-nw-meridian-2",
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "646187.50",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-nw-northbridge",
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "1117500.00",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-nw-granite",
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_DISTRIBUTION",
+      "id": "dist-nwf-1",
+      "date": "2026-04-15",
+      "fund_entity_id": "nw-founders-ii",
+      "distribution_number": 1,
+      "amount": {
+        "amount": "600000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "153750.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "401625.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "44625.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nwf-priya-1",
+      "date": "2026-04-15",
+      "security_id": "sec-nwf-priya",
+      "fund_distribution_id": "dist-nwf-1",
+      "amount": {
+        "amount": "370250.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "102500.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "267750.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nwf-marcus-1",
+      "date": "2026-04-15",
+      "security_id": "sec-nwf-marcus",
+      "fund_distribution_id": "dist-nwf-1",
+      "amount": {
+        "amount": "185125.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "51250.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "133875.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nwf-gp-1",
+      "date": "2026-04-15",
+      "security_id": "sec-nwf-gp",
+      "fund_distribution_id": "dist-nwf-1",
+      "amount": {
+        "amount": "44625.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "29750.00",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-nwf-priya",
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "14875.00",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-nwf-marcus",
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_DISTRIBUTION",
+      "id": "dist-nws-1",
+      "date": "2026-04-15",
+      "fund_entity_id": "nw-spv-falcon",
+      "distribution_number": 1,
+      "amount": {
+        "amount": "12500000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "5000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "6000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "1500000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nws-meridian-1",
+      "date": "2026-04-15",
+      "security_id": "sec-nws-meridian",
+      "fund_distribution_id": "dist-nws-1",
+      "amount": {
+        "amount": "6600000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "3000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "3600000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nws-lakeshore-1",
+      "date": "2026-04-15",
+      "security_id": "sec-nws-lakeshore",
+      "fund_distribution_id": "dist-nws-1",
+      "amount": {
+        "amount": "4400000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "RETURN_OF_CAPITAL",
+          "amount": {
+            "amount": "2000000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "RESIDUAL_PROFIT",
+          "amount": {
+            "amount": "2400000.00",
+            "currency": "USD"
+          },
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_DISTRIBUTION",
+      "id": "dis-nws-mm-1",
+      "date": "2026-04-15",
+      "security_id": "sec-nws-mm",
+      "fund_distribution_id": "dist-nws-1",
+      "amount": {
+        "amount": "1500000.00",
+        "currency": "USD"
+      },
+      "components": [
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "900000.00",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-nws-meridian",
+          "portfolio_investment_id": "pi-falcon"
+        },
+        {
+          "distribution_type": "CARRIED_INTEREST",
+          "amount": {
+            "amount": "600000.00",
+            "currency": "USD"
+          },
+          "attributable_security_id": "sec-nws-lakeshore",
+          "portfolio_investment_id": "pi-falcon"
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nw-lakeshore-2026h1",
+      "date": "2026-06-30",
+      "security_id": "sec-nw-lakeshore",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "9600000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "UNREALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "-640000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-1855625.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nw-bayview-2026h1",
+      "date": "2026-06-30",
+      "security_id": "sec-nw-bayview",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "7200000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "UNREALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "-480000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-1384687.50",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nw-meridian-2-2026h1",
+      "date": "2026-06-30",
+      "security_id": "sec-nw-meridian-2",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "3360000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "UNREALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "-224000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-646187.50",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nw-northbridge-2026h1",
+      "date": "2026-06-30",
+      "security_id": "sec-nw-northbridge",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "3360000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "UNREALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "-224000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-646187.50",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nw-granite-2026h1",
+      "date": "2026-06-30",
+      "security_id": "sec-nw-granite",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "6000000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "UNREALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "-400000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-1117500.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nw-gp-2026h1",
+      "date": "2026-06-30",
+      "security_id": "sec-nw-ii-gp",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "480000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "UNREALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "-32000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "5650187.50",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nwf-priya-2026h1",
+      "date": "2026-06-30",
+      "security_id": "sec-nwf-priya",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "300000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "UNREALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "-20000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-29750.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nwf-marcus-2026h1",
+      "date": "2026-06-30",
+      "security_id": "sec-nwf-marcus",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "150000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "UNREALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "-10000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-14875.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nwf-gp-2026h1",
+      "date": "2026-06-30",
+      "security_id": "sec-nwf-gp",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "44625.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nws-meridian-2026h1",
+      "date": "2026-06-30",
+      "security_id": "sec-nws-meridian",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "4500000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-900000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nws-lakeshore-2026h1",
+      "date": "2026-06-30",
+      "security_id": "sec-nws-lakeshore",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "REALIZED_GAIN_LOSS",
+          "amount": {
+            "amount": "3000000.00",
+            "currency": "USD"
+          }
+        },
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "-600000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "object_type": "TX_FUND_INTEREST_ALLOCATION",
+      "id": "alc-nws-mm-2026h1",
+      "date": "2026-06-30",
+      "security_id": "sec-nws-mm",
+      "period_start_date": "2026-01-01",
+      "components": [
+        {
+          "allocation_type": "CARRIED_INTEREST_REALLOCATION",
+          "amount": {
+            "amount": "1500000.00",
+            "currency": "USD"
+          }
+        }
+      ]
+    }
+  ]
+}

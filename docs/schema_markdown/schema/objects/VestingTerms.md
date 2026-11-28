@@ -512,6 +512,82 @@ For a more thorough explanation, see [Vesting Terms Explained](../../explainers/
         "next_condition_ids": []
       }
     ]
+  },
+  {
+    "object_type": "VESTING_TERMS",
+    "id": "vt-nw-carry",
+    "name": "Carry Points - Four Year Annual",
+    "description": "25% of the carried interest points vest on each of the first four anniversaries of the vesting start date, subject to continued service.",
+    "allocation_type": "CUMULATIVE_ROUNDING",
+    "vesting_conditions": [
+      {
+        "id": "vesting-start",
+        "quantity": "0",
+        "trigger": {
+          "type": "VESTING_START_DATE"
+        },
+        "next_condition_ids": [
+          "annual"
+        ]
+      },
+      {
+        "id": "annual",
+        "description": "1/4 of the points vest on each anniversary of the vesting start date",
+        "portion": {
+          "numerator": "1",
+          "denominator": "4"
+        },
+        "trigger": {
+          "type": "VESTING_SCHEDULE_RELATIVE",
+          "period": {
+            "length": 12,
+            "type": "MONTHS",
+            "occurrences": 4,
+            "day_of_month": "VESTING_START_DAY_OR_LAST_DAY_OF_MONTH"
+          },
+          "relative_to_condition_id": "vesting-start"
+        },
+        "next_condition_ids": []
+      }
+    ]
+  },
+  {
+    "object_type": "VESTING_TERMS",
+    "id": "vt-hp-carry",
+    "name": "Carry Points - Five Year Annual",
+    "description": "20% of the carried interest points vest on each of the first five anniversaries of the vesting start date, subject to continued service.",
+    "allocation_type": "CUMULATIVE_ROUNDING",
+    "vesting_conditions": [
+      {
+        "id": "vesting-start",
+        "quantity": "0",
+        "trigger": {
+          "type": "VESTING_START_DATE"
+        },
+        "next_condition_ids": [
+          "annual"
+        ]
+      },
+      {
+        "id": "annual",
+        "description": "1/5 of the points vest on each anniversary of the vesting start date",
+        "portion": {
+          "numerator": "1",
+          "denominator": "5"
+        },
+        "trigger": {
+          "type": "VESTING_SCHEDULE_RELATIVE",
+          "period": {
+            "length": 12,
+            "type": "MONTHS",
+            "occurrences": 5,
+            "day_of_month": "VESTING_START_DAY_OR_LAST_DAY_OF_MONTH"
+          },
+          "relative_to_condition_id": "vesting-start"
+        },
+        "next_condition_ids": []
+      }
+    ]
   }
 ]
 ```
