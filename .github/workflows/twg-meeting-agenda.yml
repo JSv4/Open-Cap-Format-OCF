@@ -1,0 +1,54 @@
+name: TWG Meeting Agenda
+
+on:
+  schedule:
+    # Every Monday at 14:17 UTC. Cron has no "every other week", so the script skips the Mondays in
+    # between, counting from January 4, 2027.
+    - cron: "17 14 * * 1"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: show the agenda on the run's page without opening a discussion"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  discussions: write
+  issues: read
+  pull-requests: read
+
+concurrency:
+  group: twg-meeting-agenda
+
+jobs:
+  post-agenda:
+    name: Post TWG Meeting Agenda
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: .github/twg-agenda
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: "npm"
+          cache-dependency-path: .github/twg-agenda/package-lock.json
+
+      - name: Install Dependencies
+        run: npm ci --omit=dev --ignore-scripts
+
+      - name: Summarize Pull Requests and Open Discussion
+        run: npm start
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DISCUSSION_CATEGORY: ${{ vars.TWG_DISCUSSION_CATEGORY }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          GITHUB_TOKEN: ${{ github.token }}
