@@ -2,6 +2,8 @@
 export default {
   preset: "ts-jest/presets/default-esm",
   testEnvironment: "node",
+  // The packages under .github have their own dependencies and test runner.
+  modulePathIgnorePatterns: ["<rootDir>/.github/"],
   globals: {
     "ts-jest": {
       useESM: true,
